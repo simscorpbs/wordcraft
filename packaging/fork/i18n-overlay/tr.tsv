@@ -1,0 +1,57 @@
+# tr: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	iCloud Drive, OneDrive veya Google Drive içindeki bir geçmiş klasörü o hesap kadar gizlidir: erişimi olan herkes önceki sürümlerinizi açabilir.
+	Accent color:	Vurgu rengi:
+	Also keep the history in the settings folder	Geçmişi ayarlar klasöründe de tut
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Otomatik Kaydet dosyayı yazamadı: {error}. Birazdan yeniden denenecek.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Otomatik Kaydet duraklatıldı: Bu dosya başka bir cihazda değiştirildi. Tutulacak sürümü seçmek için tıklayın.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Otomatik Kaydet duraklatıldı: Bu dosya başka bir yere taşındı veya orada silindi. Yapılacak işlemi seçmek için tıklayın.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Otomatik Kaydet, her değişikliği dosyaya kaydeder. WordCraft anahtarın durumunu her dosya için hatırlar.
+	AutoSave stopped so that neither version is lost.	Hiçbir sürüm kaybolmasın diye Otomatik Kaydet durduruldu.
+	BSD	BSD
+	Choose a preset or pick a custom accent color.	Hazır veya özel bir vurgu rengi seçin.
+	Classic blue	Klasik mavi
+	Cloud Status	Bulut durumu
+	Computer	Bilgisayar
+	Copy it there	Oraya kopyala
+	Copying the version history to the new folder…	Sürüm geçmişi yeni klasöre kopyalanıyor…
+	Decide later	Daha sonra karar ver
+	Deep blue	Koyu mavi
+	Delete all version history…	Tüm sürüm geçmişini sil…
+	Delete every document's version history, in every history folder? This cannot be undone.	Tüm belgelerin sürüm geçmişi tüm geçmiş klasörlerinden silinsin mi? Bu işlem geri alınamaz.
+	Delete this document's history…	Bu belgenin geçmişini sil…
+	Delete this document's version history, in every history folder? This cannot be undone.	Bu belgenin sürüm geçmişi tüm geçmiş klasörlerinden silinsin mi? Bu işlem geri alınamaz.
+	Device name in the history:	Geçmişteki aygıt adı:
+	History already kept:	Önceden tutulan geçmiş:
+	History folder:	Geçmiş klasörü:
+	Keep both	İkisini de koru
+	Keep both saves this version as a copy beside the other.	İkisini de koruyun ve bu sürümü diğerinin yanında kopya olarak kaydedin.
+	Keep this version	Bu sürümü koru
+	Leave it where it is	Olduğu yerde bırak
+	Linux	Linux
+	Mac	Mac
+	Move it there	Oraya taşı
+	No versions yet.	Henüz sürüm yok.
+	Not reachable now; brought up to date when it is back:	Şu anda erişilemiyor; geri geldiğinde güncellenecek:
+	Not set: the settings folder	Ayarlanmadı: ayarlar klasörü
+	Open the other version	Diğer sürümü aç
+	Open version	Sürümü aç
+	Other location…	Başka konum…
+	Previous version	Önceki sürüm
+	Resolve Save Conflict	Kaydetme çakışmasını çöz
+	Save a copy	Bir kopya kaydet
+	Save it here again	Buraya yeniden kaydet
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Otomatik Kaydet'i açmak için belgeyi kaydedin (WordCraft bu dosyayı diskte denetleyemedi)
+	Save to Cloud	Buluta kaydet
+	Show Discord button in the title bar	Başlık çubuğunda Discord düğmesini göster
+	Show account picture in the title bar	Başlık çubuğunda hesap resmini göster
+	Show group titles	Grup başlıklarını göster
+	Standard blue	Standart mavi
+	Turn on AutoSave by default	Otomatik Kaydet'i varsayılan olarak aç
+	Use the settings folder	Ayarlar klasörünü kullan
+	Version history	Sürüm geçmişi
+	Where should AutoSave keep this document?	Otomatik Kaydet bu belgeyi nerede tutmalı?
+	Yesterday	Dün
+	{name} was changed on another device	{name} başka bir cihazda değiştirildi
+	{name} was moved or deleted elsewhere	{name} başka bir yere taşındı veya orada silindi

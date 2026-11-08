@@ -2492,6 +2492,7 @@ impl crate::Session {
     }
 
     #[cfg(not(target_arch = "wasm32"))]
+    #[allow(clippy::too_many_arguments)]
     fn record_version_with(
         &mut self,
         path: &Path,

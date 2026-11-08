@@ -1,0 +1,36 @@
+# ja: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	Accent color:	アクセントカラー:
+	AutoSave couldn't write the file: {error}. It will try again shortly.	自動保存でファイルに書き込めませんでした: {error}。まもなく再試行します。
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	自動保存は一時停止中です。このファイルは別のデバイスで変更されました。保持するバージョンを選ぶにはクリックしてください。
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	自動保存は一時停止中です。このファイルは別の場所に移動または削除されました。操作を選ぶにはクリックしてください。
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	自動保存は変更のたびにファイルへ保存します。WordCraft はファイルごとにスイッチの状態を記憶します。
+	AutoSave stopped so that neither version is lost.	どちらのバージョンも失われないよう、自動保存を停止しました。
+	Choose a preset or pick a custom accent color.	プリセットまたはカスタムのアクセントカラーを選択します。
+	Classic blue	クラシックブルー
+	Cloud Status	クラウドの状態
+	Decide later	後で決める
+	Deep blue	濃い青
+	Keep both	両方を保持
+	Keep both saves this version as a copy beside the other.	両方を保持し、このバージョンをもう一方の横にコピーとして保存します。
+	Keep this version	このバージョンを保持
+	No versions yet.	バージョンはまだありません。
+	Open the other version	もう一方のバージョンを開く
+	Open version	バージョンを開く
+	Other location…	その他の場所…
+	Previous version	以前のバージョン
+	Resolve Save Conflict	保存の競合を解決
+	Save a copy	コピーを保存
+	Save it here again	ここにもう一度保存
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	自動保存をオンにするには文書を保存してください（WordCraft はディスク上のこのファイルを確認できませんでした）
+	Save to Cloud	クラウドに保存
+	Show Discord button in the title bar	タイトル バーに Discord ボタンを表示する
+	Show account picture in the title bar	タイトル バーにアカウントの画像を表示する
+	Show group titles	グループ名を表示
+	Standard blue	標準の青
+	Turn on AutoSave by default	既定で自動保存をオンにする
+	Where should AutoSave keep this document?	このドキュメントを自動保存する場所を選択してください。
+	Yesterday	昨日
+	{name} was changed on another device	{name} は別のデバイスで変更されました
+	{name} was moved or deleted elsewhere	{name} は別の場所に移動または削除されました

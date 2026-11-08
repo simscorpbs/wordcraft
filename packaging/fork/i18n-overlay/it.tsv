@@ -1,0 +1,57 @@
+# it: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	Una cartella della cronologia in iCloud Drive, OneDrive o Google Drive è riservata quanto quell'account: chiunque vi abbia accesso può aprire le versioni precedenti.
+	Accent color:	Colore principale:
+	Also keep the history in the settings folder	Conserva la cronologia anche nella cartella delle impostazioni
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Il salvataggio automatico non è riuscito a scrivere il file: {error}. Riproverà tra poco.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Il salvataggio automatico è in pausa: questo file è stato modificato su un altro dispositivo. Fai clic per scegliere quale versione mantenere.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Il salvataggio automatico è in pausa: questo file è stato spostato o eliminato altrove. Fai clic per scegliere cosa fare.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Il salvataggio automatico salva ogni modifica nel file. WordCraft ricorda l’interruttore di ogni file.
+	AutoSave stopped so that neither version is lost.	Il salvataggio automatico è stato sospeso per non perdere nessuna versione.
+	BSD	BSD
+	Choose a preset or pick a custom accent color.	Scegli un colore principale preimpostato o personalizzato.
+	Classic blue	Blu classico
+	Cloud Status	Stato del cloud
+	Computer	Computer
+	Copy it there	Copiala lì
+	Copying the version history to the new folder…	Copia della cronologia versioni nella nuova cartella…
+	Decide later	Decidi in seguito
+	Deep blue	Blu scuro
+	Delete all version history…	Elimina tutta la cronologia versioni…
+	Delete every document's version history, in every history folder? This cannot be undone.	Eliminare la cronologia versioni di tutti i documenti, in tutte le cartelle della cronologia? L'operazione non può essere annullata.
+	Delete this document's history…	Elimina la cronologia di questo documento…
+	Delete this document's version history, in every history folder? This cannot be undone.	Eliminare la cronologia versioni di questo documento, in tutte le cartelle della cronologia? L'operazione non può essere annullata.
+	Device name in the history:	Nome del dispositivo nella cronologia:
+	History already kept:	Cronologia già conservata:
+	History folder:	Cartella della cronologia:
+	Keep both	Mantieni entrambe
+	Keep both saves this version as a copy beside the other.	Mantieni entrambe e salva questa versione come copia accanto all’altra.
+	Keep this version	Mantieni questa versione
+	Leave it where it is	Lasciala dov'è
+	Linux	Linux
+	Mac	Mac
+	Move it there	Spostala lì
+	No versions yet.	Non ci sono ancora versioni.
+	Not reachable now; brought up to date when it is back:	Non raggiungibile ora; verrà aggiornata quando tornerà disponibile:
+	Not set: the settings folder	Non impostata: la cartella delle impostazioni
+	Open the other version	Apri l’altra versione
+	Open version	Apri versione
+	Other location…	Altra posizione…
+	Previous version	Versione precedente
+	Resolve Save Conflict	Risolvi conflitto di salvataggio
+	Save a copy	Salva una copia
+	Save it here again	Salva di nuovo qui
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Salva il documento per attivare il salvataggio automatico (WordCraft non è riuscito a controllare questo file sul disco)
+	Save to Cloud	Salva nel cloud
+	Show Discord button in the title bar	Mostra il pulsante Discord nella barra del titolo
+	Show account picture in the title bar	Mostra la foto dell'account nella barra del titolo
+	Show group titles	Mostra i titoli dei gruppi
+	Standard blue	Blu standard
+	Turn on AutoSave by default	Attiva il salvataggio automatico per impostazione predefinita
+	Use the settings folder	Usa la cartella delle impostazioni
+	Version history	Cronologia versioni
+	Where should AutoSave keep this document?	Dove deve conservare questo documento il salvataggio automatico?
+	Yesterday	Ieri
+	{name} was changed on another device	{name} è stato modificato su un altro dispositivo
+	{name} was moved or deleted elsewhere	{name} è stato spostato o eliminato altrove

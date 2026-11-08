@@ -1,0 +1,57 @@
+# sv: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	En historikmapp i iCloud Drive, OneDrive eller Google Drive är lika privat som det kontot: alla med åtkomst kan öppna dina tidigare versioner.
+	Accent color:	Accentfärg:
+	Also keep the history in the settings folder	Behåll historiken även i inställningsmappen
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Autospara kunde inte skriva filen: {error}. Det försöker igen om en stund.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Autosparning är pausad: den här filen ändrades på en annan enhet. Klicka för att välja vilken version som ska behållas.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Autosparning är pausad: den här filen flyttades eller togs bort någon annanstans. Klicka för att välja vad som ska göras.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Autospara sparar varje ändring i filen. WordCraft kommer ihåg reglaget för varje fil.
+	AutoSave stopped so that neither version is lost.	Autosparning har stoppats så att ingen version går förlorad.
+	BSD	BSD
+	Choose a preset or pick a custom accent color.	Välj en förinställd eller anpassad accentfärg.
+	Classic blue	Klassisk blå
+	Cloud Status	Molnstatus
+	Computer	Dator
+	Copy it there	Kopiera den dit
+	Copying the version history to the new folder…	Versionshistoriken kopieras till den nya mappen…
+	Decide later	Bestäm senare
+	Deep blue	Mörkblå
+	Delete all version history…	Ta bort all versionshistorik…
+	Delete every document's version history, in every history folder? This cannot be undone.	Ta bort versionshistoriken för alla dokument i alla historikmappar? Det går inte att ångra.
+	Delete this document's history…	Ta bort historiken för det här dokumentet…
+	Delete this document's version history, in every history folder? This cannot be undone.	Ta bort versionshistoriken för det här dokumentet i alla historikmappar? Det går inte att ångra.
+	Device name in the history:	Enhetsnamn i historiken:
+	History already kept:	Historik som redan sparats:
+	History folder:	Mapp för historiken:
+	Keep both	Behåll båda
+	Keep both saves this version as a copy beside the other.	Behåll båda och spara den här versionen som en kopia bredvid den andra.
+	Keep this version	Behåll den här versionen
+	Leave it where it is	Låt den ligga kvar
+	Linux	Linux
+	Mac	Mac
+	Move it there	Flytta den dit
+	No versions yet.	Inga versioner ännu.
+	Not reachable now; brought up to date when it is back:	Går inte att nå nu; uppdateras när den är tillbaka:
+	Not set: the settings folder	Inte angiven: inställningsmappen
+	Open the other version	Öppna den andra versionen
+	Open version	Öppna version
+	Other location…	Annan plats…
+	Previous version	Tidigare version
+	Resolve Save Conflict	Lös sparningskonflikt
+	Save a copy	Spara en kopia
+	Save it here again	Spara här igen
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Spara dokumentet för att slå på Autospara (WordCraft kunde inte kontrollera filen på disken)
+	Save to Cloud	Spara i molnet
+	Show Discord button in the title bar	Visa Discord-knappen i namnlisten
+	Show account picture in the title bar	Visa kontobilden i namnlisten
+	Show group titles	Visa grupprubriker
+	Standard blue	Standardblå
+	Turn on AutoSave by default	Slå på Autospara som standard
+	Use the settings folder	Använd inställningsmappen
+	Version history	Versionshistorik
+	Where should AutoSave keep this document?	Var ska autosparning spara det här dokumentet?
+	Yesterday	I går
+	{name} was changed on another device	{name} ändrades på en annan enhet
+	{name} was moved or deleted elsewhere	{name} flyttades eller togs bort någon annanstans

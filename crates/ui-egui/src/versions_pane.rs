@@ -212,7 +212,7 @@ pub fn show(app: &mut WordApp, ui: &mut Ui) {
 
 /// The id of a version's row in the pane.
 pub(crate) fn row_id(version: &str) -> egui::Id {
-    egui::Id::new(("version_row", version))
+    egui::Id::unique(("version_row", version))
 }
 
 /// One version: its time and author, and Open version. The version being viewed is highlighted
@@ -428,8 +428,9 @@ mod tests {
         h.run_steps(3);
         assert!(!h.state().version_compared);
         assert_eq!(text(h.state()), "First draft");
-        // Close goes back to the document as it was, unsaved changes and all.
-        h.get_by_label("Close").click();
+        // Close (the previous version's bar, not the pane's) goes back to the document as it
+        // was, unsaved changes and all.
+        h.query_all_by_label("Close").next().expect("the bar's Close").click();
         h.run_steps(3);
         assert!(h.state().session.previous_version().is_none());
         assert_eq!(text(h.state()), "Second draft unsaved");
@@ -468,11 +469,12 @@ mod tests {
         assert!(app.has_document());
         assert_eq!(text(&app), "Second draft unsaved", "Close closed only the previous version");
 
-        // New asks about the document's unsaved changes.
+        // New opens beside the documents (upstream's multi-document model): the previous version
+        // closes first and the document stays open, unsaved changes and all.
         app.run("file.versions", json!({"open": first.clone()})).unwrap();
-        let r = app.run("file.new", json!({})).unwrap();
-        assert_eq!(r["pending"], json!("saveChanges"), "the document's unsaved changes are asked about");
-        assert_eq!(text(&app), "Second draft unsaved");
+        app.run("file.new", json!({})).unwrap();
+        assert!(app.session.previous_version().is_none());
+        app.run("file.close", json!({"discard": true})).ok();
         app.dialog = None;
 
         app.run("file.versions", json!({"open": first.clone()})).unwrap();
@@ -481,10 +483,11 @@ mod tests {
         assert_eq!(text(&app), "Second draft unsaved");
         app.dialog = None;
 
-        // With AutoSave on, New writes the document's changes to its file first.
+        // With AutoSave on, closing writes the document's changes to its file first.
         app.session.autosave = true;
         app.run("file.versions", json!({"open": first})).unwrap();
-        app.run("file.new", json!({})).unwrap();
+        app.run("file.close", json!({})).unwrap();
+        app.run("file.close", json!({})).unwrap();
         let saved = wordcraft_engine::io::open_path(&dir.join("Notes.docx")).unwrap();
         assert_eq!(saved.plain_text(wordcraft_doc::StoryRef::Body), "Second draft unsaved");
         let _ = std::fs::remove_dir_all(dir);

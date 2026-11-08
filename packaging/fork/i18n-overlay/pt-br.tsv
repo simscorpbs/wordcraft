@@ -1,0 +1,1199 @@
+# pt-br: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	1×2 Empty Matrix	Matriz vazia 1×2
+	1×3 Empty Matrix	Matriz vazia 1×3
+	2×1 Empty Matrix	Matriz vazia 2×1
+	2×2 Determinant	Determinante 2×2
+	2×2 Empty Matrix	Matriz vazia 2×2
+	2×2 Identity Matrix	Matriz identidade 2×2
+	2×2 Identity Matrix (sparse)	Matriz identidade 2×2 (esparsa)
+	2×2 Matrix in Brackets	Matriz 2×2 entre colchetes
+	2×2 Matrix in Double Bars	Matriz 2×2 entre barras duplas
+	2×2 Matrix in Parentheses	Matriz 2×2 entre parênteses
+	2×3 Empty Matrix	Matriz vazia 2×3
+	3×1 Empty Matrix	Matriz vazia 3×1
+	3×2 Empty Matrix	Matriz vazia 3×2
+	3×3 Empty Matrix	Matriz vazia 3×3
+	3×3 Identity Matrix	Matriz identidade 3×3
+	3×3 Identity Matrix (sparse)	Matriz identidade 3×3 (esparsa)
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	Uma pasta de histórico no iCloud Drive, no OneDrive ou no Google Drive é tão privada quanto essa conta: quem tiver acesso a ela pode abrir suas versões anteriores.
+	A xor B	A xor B
+	APA	APA
+	ASAP	PRIORIDADE
+	AaBbCcDd	AaBbCcDd
+	Above Chart	Acima do Gráfico
+	Absolute value cases	Casos do valor absoluto
+	Accent color:	Cor de destaque:
+	Accents	Acentos
+	Accept All Changes	Aceitar Todas as Alterações
+	Accept This Change	Aceitar Esta Alteração
+	Accessibility Pane	Painel de Acessibilidade
+	Acute	Acento agudo
+	Add Chart Element	Adicionar Elemento de Gráfico
+	Add Condition	Adicionar Condição
+	Add Field	Adicionar Campo
+	Add Font…	Adicionar Fonte…
+	Add New Source…	Adicionar Nova Fonte…
+	Add Object to Selection	Adicionar Objeto à Seleção
+	Add Pen	Adicionar Caneta
+	Add Shape	Adicionar Forma
+	Add Space Before Paragraph	Adicionar Espaço Antes do Parágrafo
+	Add Text	Adicionar Texto
+	Add a Table	Adicionar uma Tabela
+	Add to Dictionary	Adicionar ao Dicionário
+	Add to Quick Access Toolbar	Adicionar à barra de ferramentas de acesso rápido
+	Add to Style Gallery	Adicionar à Galeria de Estilos
+	Add/Edit\nBibliography	Adicionar/Editar\nBibliografia
+	Add/Edit\nCitation	Adicionar/Editar\nCitação
+	Add\nNote	Adicionar\nNota
+	Add\nPen	Adicionar\nCaneta
+	Added Fonts	Fontes Adicionadas
+	Address Block	Bloco de Endereço
+	Address\nBlock	Bloco de\nEndereço
+	Align Left	Alinhar à Esquerda
+	Align Right	Alinhar à Direita
+	Align Text	Alinhar Texto
+	All - Linear	Tudo - Linear
+	All - Professional	Tudo - Profissional
+	All Borders	Todas as Bordas
+	All Caps	Todas em Maiúsculas
+	All Markup	Toda a Marcação
+	All caps	Todas em maiúsculas
+	Allow row to break across pages	Permitir que a linha da tabela se divida entre páginas
+	Also keep the history in the settings folder	Manter o histórico também na pasta de configurações
+	Alt Text	Texto Alternativo
+	Alt Text Pane	Painel de Texto Alternativo
+	Alt\nText	Texto\nAlternativo
+	Angle Brackets	Colchetes angulares
+	Angle Brackets with Separator	Colchetes angulares com separador
+	Angle Brackets with Two Separators	Colchetes angulares com dois separadores
+	Annotation Reference	Referência de comentário
+	Annotation Subject	Assunto do comentário
+	Annotation Text	Texto de comentário
+	Apply Character Style	Aplicar Estilo de Caractere
+	Apply Style	Aplicar Estilo
+	Arrange\nAll	Organizar\nTudo
+	Artistic Effects	Efeitos Artísticos
+	Asian Typography	Tipografia Asiática
+	Attach Template	Anexar Modelo
+	Auto	Automático
+	Auto ({percent}%)	Automático ({percent}%)
+	AutoCorrect Options	Opções de Autocorreção
+	AutoFit Contents	Autoajustar ao Conteúdo
+	AutoFit Window	Autoajustar à Janela
+	AutoSave couldn't write the file: {error}. It will try again shortly.	O salvamento automático não conseguiu gravar o arquivo: {error}. Ele tentará de novo em instantes.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	O salvamento automático está pausado: este arquivo foi alterado em outro dispositivo. Clique para escolher qual versão manter.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	O salvamento automático está pausado: este arquivo foi movido ou excluído em outro local. Clique para escolher o que fazer.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	O salvamento automático grava cada alteração no arquivo. O WordCraft lembra a opção de cada arquivo.
+	AutoSave stopped so that neither version is lost.	O salvamento automático foi interrompido para que nenhuma versão seja perdida.
+	AutoText	Texto Automático
+	Automatic follows your system's language. Menus and commands change; your documents don't.	O modo Automático segue o idioma do sistema. Os menus e comandos mudam. Os documentos não mudam.
+	Automatically Update Document Styles	Atualizar Automaticamente os Estilos do Documento
+	Automatically add words to list (First Letter)	Adicionar palavras à lista automaticamente (Primeira letra)
+	Automatically add words to list (INitial CAps)	Adicionar palavras à lista automaticamente (DUas INiciais)
+	B4 (JIS)   10.12" × 14.33"	B4 (JIS)   10,12" × 14,33"
+	B5 (JIS)   7.17" × 10.12"	B5 (JIS)   7,17" × 10,12"
+	BSD	BSD
+	Back to the current version	Voltar à versão atual
+	Banded Columns	Colunas em Tiras
+	Banded Rows	Linhas em Tiras
+	Baseline Dots	Pontos na linha de base
+	Basic Math	Matemática básica
+	Bayes' rule	Teorema de Bayes
+	Binomial Coefficient	Coeficiente binomial
+	Binomial Coefficient (angle)	Coeficiente binomial (angular)
+	Binomial Coefficient with Angle Brackets	Coeficiente binomial entre colchetes angulares
+	Binomial expansion of (x+a)ⁿ	Expansão binomial de (x+a)ⁿ
+	Blank Page	Página em Branco
+	Block\nAuthors	Bloquear\nAutores
+	Body Text	Corpo de Texto
+	Body text in a short paragraph to show spacing.	Corpo do texto em um parágrafo curto para mostrar o espaçamento.
+	Book Title	Título do livro
+	Bookmark text	Texto do indicador
+	Bookmarks	Indicadores
+	Border Painter	Pincel de Bordas
+	Border\nPainter	Pincel de\nBordas
+	Borders and Shading	Bordas e Sombreamento
+	Borders and Shading…	Bordas e Sombreamento…
+	Bottom Border	Borda Inferior
+	Bottom of Page	Fim da Página
+	Boxed Formula	Fórmula em caixa
+	Boxed Formula (example)	Fórmula em caixa (exemplo)
+	Boxed Formulas	Fórmulas em caixa
+	Braces	Chaves
+	Braces with Separator	Chaves com separador
+	Brackets	Colchetes
+	Brackets with Separators	Delimitadores com separadores
+	Break Link	Quebrar Vínculo
+	Breve	Bráquia
+	Bring Forward	Trazer para a Frente
+	Building Block Gallery Content Control	Controle de Conteúdo da Galeria de Blocos de Construção
+	Bullet Library	Biblioteca de Marcadores
+	CONFIDENTIAL	CONFIDENCIAL
+	Canvas Member	Item da Tela
+	Capitalize Each Word	Cada Palavra Em Maiúscula
+	Capitalize the first word of a sentence	Comece a frase com letra maiúscula
+	Caption Numbering	Numeração de Legendas
+	Caret Character	Caractere de circunflexo
+	Case changes	Alterações de maiúsculas e minúsculas
+	Cases (Three Conditions)	Casos (três condições)
+	Cases (Two Conditions)	Casos (duas condições)
+	Cases and Stacks	Casos e pilhas
+	Ceiling	Teto
+	Cell Margins	Margens das Células
+	Cell Size	Tamanho das Células
+	Cell\nMargins	Margens\ndas Células
+	Centered as Group	Centralizado como grupo
+	Change Case	Alterar Maiúsculas e Minúsculas
+	Change Chart Type	Alterar Tipo de Gráfico
+	Change Colors	Alterar Cores
+	Change Layout	Alterar Layout
+	Change List Level	Alterar Nível da Lista
+	Change Picture	Alterar Imagem
+	Change Shape	Alterar Forma
+	Change Structure	Alterar Estrutura
+	Change in y over change in x	Variação de y sobre variação de x
+	Change to Display	Alterar para Exibição
+	Change to Level 1	Alterar para o nível 1
+	Change to Level 2	Alterar para o nível 2
+	Change to Level 3	Alterar para o nível 3
+	Change to Level 4	Alterar para o nível 4
+	Change to Level 5	Alterar para o nível 5
+	Change to Level 6	Alterar para o nível 6
+	Change to Level 7	Alterar para o nível 7
+	Change to Level 8	Alterar para o nível 8
+	Change to Level 9	Alterar para o nível 9
+	Character Position	Posição de Caracteres
+	Character Scale	Escala de Caracteres
+	Character Shading	Sombreamento de Caracteres
+	Character Spacing	Espaçamento entre Caracteres
+	Chart Design	Design do Gráfico
+	Chart Layouts	Layouts de Gráfico
+	Chart Title	Título do Gráfico
+	Check	Caron
+	Check Accessibility	Verificar Acessibilidade
+	Check Box Content Control	Controle de Conteúdo de Caixa de Seleção
+	Check Compatibility	Verificar Compatibilidade
+	Check for Errors	Verificar Erros
+	Check\nAccessibility	Verificar\nAcessibilidade
+	Chicago	Chicago
+	Choose List Item	Escolher Item da Lista
+	Choose a preset or pick a custom accent color.	Escolha uma cor de destaque predefinida ou personalizada.
+	Circle area from its radius	Área do círculo pelo raio
+	Circled Dot	Ponto circulado
+	Circled Plus	Mais circulado
+	Circled Times	Vezes circulado
+	Citation Style	Estilo de Citação
+	Citations & Bibliography	Citações e Bibliografia
+	Classic blue	Azul clássico
+	Clear All	Limpar Tudo
+	Clear All Formatting	Limpar Toda a Formatação
+	Clear Character Formatting	Limpar formatação de caracteres
+	Clear Formatting Level	Limpar Nível de Formatação
+	Click level to modify:	Clique no nível que deseja modificar:
+	Click to switch back to inserting	Clique para voltar ao modo de inserção
+	Clipboard	Área de Transferência
+	Clipboard Items	Itens da Área de Transferência
+	Clipboard Pane	Painel da Área de Transferência
+	Close Equation	Fechar Equação
+	Close Header and Footer	Fechar Cabeçalho e Rodapé
+	Close Outline View	Fechar Estrutura de Tópicos
+	Close Outline\nView	Fechar Estrutura\nde Tópicos
+	Cloud Status	Status da nuvem
+	Collapse Selection	Recolher Seleção
+	Colon Equal	Dois-pontos igual
+	Column Break	Quebra de Coluna
+	Column Selection	Seleção de Coluna
+	Combine Documents	Combinar Documentos
+	Combo Box Content Control	Controle de Conteúdo de Caixa de Combinação
+	Comments Pane	Painel de Comentários
+	Common Accent Objects	Objetos de acento comuns
+	Common Brackets	Delimitadores comuns
+	Common Fractions	Frações comuns
+	Common Functions	Funções comuns
+	Common Large Operators	Operadores grandes comuns
+	Common Operator Structures	Estruturas de operadores comuns
+	Common Operators	Operadores comuns
+	Common Radicals	Radicais comuns
+	Common Subscripts and Superscripts	Subscritos e sobrescritos comuns
+	Compare Documents	Comparar Documentos
+	Comparing with another file needs the desktop app.	Para comparar com outro arquivo, é preciso o aplicativo para computador.
+	Compress Pictures	Compactar Imagens
+	Computer	Computador
+	Connect Shapes	Conectar Formas
+	Content Control Properties	Propriedades do Controle de Conteúdo
+	Content Control at Selection	Controle de Conteúdo na Seleção
+	Continue without restoring	Continuar sem restaurar
+	Contour Integral	Integral de contorno
+	Contour Integral with Limits	Integral de contorno com limites
+	Contour Integral with Stacked Limits	Integral de contorno com limites empilhados
+	Contour Integrals	Integrais de contorno
+	Contributors	Colaboradores
+	Convert Notes	Converter Notas
+	Convert Text to Table	Converter Texto em Tabela
+	Convert Text to Table…	Converter Texto em Tabela…
+	Convert between built-up and linear form	Converter entre a forma profissional e a linear
+	Convert to Shapes	Converter em Formas
+	Convert to Text	Converter em Texto
+	Coproduct	Coproduto
+	Coproduct with Limits	Coproduto com limites
+	Coproduct with Lower Limit	Coproduto com limite inferior
+	Coproduct with Subscript-Superscript Limits	Coproduto com limites subscrito e sobrescrito
+	Copy Formatting	Copiar Formatação
+	Copy Styles	Copiar Estilos
+	Copy it there	Copiar para lá
+	Copying the version history to the new folder…	Copiando o histórico de versões para a nova pasta…
+	Cosecant Function	Função cossecante
+	Cosine 2x	Cosseno de 2x
+	Cosine Function	Função cosseno
+	Cotangent Function	Função cotangente
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	Não foi possível salvar {name}; ele continua aberto e nada foi perdido: {error}
+	Count by:	Contar por:
+	Cover Page	Folha de Rosto
+	Create Graphic	Criar elemento gráfico
+	Create Link	Criar Vínculo
+	Create New Style	Criar Novo Estilo
+	Create Source	Criar Fonte
+	Create a Style	Criar um Estilo
+	Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document.	Crie uma estrutura de tópicos interativa do seu documento.\n\nEla ajuda a acompanhar sua posição e mover o conteúdo com rapidez.\n\nPara começar, abra a guia Página Inicial e aplique estilos de Título aos títulos do documento.
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	O corte na página só funciona em imagens sem rotação: defina a rotação como 0° primeiro ou use as caixas de corte
+	Cube Root	Raiz cúbica
+	Current - Linear	Atual - Linear
+	Current - Professional	Atual - Profissional
+	Current Position	Posição Atual
+	Custom Margins…	Margens Personalizadas…
+	Custom Table of Contents…	Sumário Personalizado…
+	Custom Watermark	Marca-d'água Personalizada
+	Custom Watermark…	Marca-d'água Personalizada…
+	Customize Keyboard	Personalizar Teclado
+	Customize Quick Access Toolbar	Personalizar a barra de ferramentas de acesso rápido
+	Customize Quick Access Toolbar…	Personalizar a barra de ferramentas de acesso rápido…
+	Customize Ribbon	Personalizar a faixa de opções
+	Customize the Ribbon…	Personalizar a faixa de opções…
+	DO NOT COPY	NÃO COPIAR
+	DRAFT	RASCUNHO
+	Dark Mode	Modo Escuro
+	Data Labels	Rótulos de Dados
+	Date & Time	Data e Hora
+	Date Picker Content Control	Controle de Conteúdo de Seletor de Data
+	Decide later	Decidir mais tarde
+	Decrease Font Size	Diminuir Tamanho da Fonte
+	Decrease Indent	Diminuir Recuo
+	Deep blue	Azul escuro
+	Default Paragraph Font	Fonte padrão do parágrafo
+	Define New Bullet	Definir Novo Marcador
+	Define New Multilevel List	Definir Nova Lista de Vários Níveis
+	Define New Multilevel List…	Definir Nova Lista de Vários Níveis…
+	Define New Number Format	Definir Novo Formato de Numeração
+	Delete Back in Equation	Excluir para Trás na Equação
+	Delete Bookmark	Excluir Indicador
+	Delete Cells	Excluir Células
+	Delete Clipboard Item	Excluir Item da Área de Transferência
+	Delete Columns	Excluir Colunas
+	Delete Comment	Excluir Comentário
+	Delete Next Word	Excluir Próxima Palavra
+	Delete Previous Word	Excluir Palavra Anterior
+	Delete Rows	Excluir Linhas
+	Delete Selected Ink	Excluir a Tinta Selecionada
+	Delete Style	Excluir Estilo
+	Delete Table	Excluir Tabela
+	Delete Table Style	Excluir Estilo de Tabela
+	Delete all version history…	Excluir todo o histórico de versões…
+	Delete every document's version history, in every history folder? This cannot be undone.	Excluir o histórico de versões de todos os documentos, em todas as pastas de histórico? Isso não pode ser desfeito.
+	Delete in Equation	Excluir na Equação
+	Delete this document's history…	Excluir o histórico deste documento…
+	Delete this document's version history, in every history folder? This cannot be undone.	Excluir o histórico de versões deste documento, em todas as pastas de histórico? Isso não pode ser desfeito.
+	Delta Equal To	Delta igual a
+	Delta over arrow	Delta sobre a seta
+	Demote to Body Text	Rebaixar para Corpo de Texto
+	Derivative as a limit	Derivada como limite
+	Design Mode	Modo de design
+	Detach Template	Desanexar Modelo
+	Device name in the history:	Nome do dispositivo no histórico:
+	Diagonal Dots	Reticências diagonais
+	Different First Page	Primeira Página Diferente
+	Different Odd & Even Pages	Páginas Ímpares e Pares Diferentes
+	Differential	Diferencial
+	Differential theta	Diferencial de theta
+	Differential x	Diferencial de x
+	Differential y	Diferencial de y
+	Differentials	Diferenciais
+	Discard the recovery copy of {name}?	Descartar a cópia de recuperação de {name}?
+	Discard…	Descartar…
+	Display for Review	Exibir para Revisão
+	Distribute Columns	Distribuir Colunas Uniformemente
+	Distribute Rows	Distribuir Linhas Uniformemente
+	Document End	Fim do Documento
+	Document Formatting	Formatação do Documento
+	Document Grid	Grade do Documento
+	Document Property	Propriedade do Documento
+	Document Start	Início do Documento
+	Document Text	Texto do Documento
+	Document Title	Título do Documento
+	Document\nPreferences	Preferências\ndo Documento
+	Don't Save	Não salvar
+	Dot dash	Ponto-traço
+	Dots	Reticências
+	Double Bar	Barra dupla
+	Double Dot	Trema
+	Double Integral	Integral dupla
+	Double Integral with Limits	Integral dupla com limites
+	Double Integral with Stacked Limits	Integral dupla com limites empilhados
+	Double Left Arrow with Text Above	Seta dupla para a esquerda com texto acima
+	Double Left Arrow with Text Below	Seta dupla para a esquerda com texto abaixo
+	Double Left Right Arrow with Text Above	Seta dupla bidirecional com texto acima
+	Double Left Right Arrow with Text Below	Seta dupla bidirecional com texto abaixo
+	Double Right Arrow with Text Above	Seta dupla para a direita com texto acima
+	Double Right Arrow with Text Below	Seta dupla para a direita com texto abaixo
+	Double Spacing	Espaçamento Duplo
+	Double Square Brackets	Colchetes duplos
+	Double Strikethrough	Tachado Duplo
+	Double Underline	Sublinhado Duplo
+	Double Vertical Bars	Barras verticais duplas
+	Double summation	Somatório duplo
+	Draw Ink	Desenhar com tinta
+	Draw Table	Desenhar Tabela
+	Drawing Canvas	Tela de Desenho
+	Drawing Tools	Ferramentas de Desenho
+	Drawing\nCanvas	Tela de\nDesenho
+	Drop Cap	Letra Capitular
+	Drop-Down List Content Control	Controle de Conteúdo de Lista Suspensa
+	E-mail Messages	Mensagens de e-mail
+	Edit Comment	Editar Comentário
+	Edit Data	Editar Dados
+	Edit Document	Editar Documento
+	Edit Equation	Editar Equação
+	Edit Field Code	Editar Código de Campo
+	Edit Footer	Editar Rodapé
+	Edit Header	Editar Cabeçalho
+	Edit Items	Editar Itens
+	Edit Recipient List	Editar Lista de Destinatários
+	Edit Source	Editar Fonte
+	Edit\nRecipient List	Editar Lista\nde Destinatários
+	Editing — edit the document directly	Edição: edite o documento diretamente
+	Empty Matrices	Matrizes vazias
+	Enclose Characters	Envolver Caracteres
+	Encrypt with Password	Criptografar com Senha
+	Endnote Reference	Referência de nota de fim
+	Endnote Text	Texto de nota de fim
+	Enter bookmark name:	Nome do indicador:
+	Enter in Equation	Enter na Equação
+	Entire caption	Legenda inteira
+	Envelope #10   4.12" × 9.50"	Envelope nº 10   4,12" × 9,50"
+	Envelope Address	Endereço do envelope
+	Envelope DL   4.33" × 8.66"	Envelope DL   4,33" × 8,66"
+	Envelope Return	Remetente do envelope
+	Equal Equal	Igual igual
+	Equal by Definition	Igual por definição
+	Equation Gallery	Galeria de Equações
+	Equation Info	Informações da Equação
+	Equation Number	Número da Equação
+	Equation Options	Opções de Equação
+	Erase Ink	Apagar Tinta
+	Euler's identity	Identidade de Euler
+	Even Banded Columns	Colunas em Tiras Pares
+	Even Banded Rows	Linhas em Tiras Pares
+	Even Page	Página Par
+	Executive   7.25" × 10.50"	Executivo   7,25" × 10,50"
+	Expand or Collapse Heading	Expandir ou Recolher Título
+	Exponential	Exponencial
+	Exponential series	Série exponencial
+	Export Page as PNG	Exportar Página como PNG
+	Export a copy to share (PDF, Word document)	Exporte uma cópia para compartilhar (PDF, documento do Word)
+	Extend Selection	Expandir Seleção
+	Extend Selection by Units	Expandir Seleção por Unidades
+	Extra space	Espaço a mais
+	Field Codes	Códigos de Campo
+	Fill	Preenchimento
+	Filter Recipients	Filtrar Destinatários
+	Find Next	Localizar Próxima
+	Find Next Editable Region	Localizar a Próxima Região Editável
+	Find Previous	Localizar Anterior
+	Find Recipient	Localizar Destinatário
+	Find What Expression	Expressão a localizar
+	Find What Text	Texto a localizar
+	Find and Replace	Localizar e Substituir
+	Find “{text}” in the document	Localizar “{text}” no documento
+	Finish & Merge	Concluir e Mesclar
+	Finish &\nMerge	Concluir e\nMesclar
+	First Column	Primeira Coluna
+	First row of data contains column headers	A primeira linha de dados contém os cabeçalhos das colunas
+	Fix Position on Page	Fixar Posição na Página
+	Fixed Column Width	Largura de Coluna Fixa
+	Flip Horizontal	Inverter Horizontalmente
+	Flip Vertical	Inverter Verticalmente
+	Floor	Piso
+	Follow number with:	Seguir número com:
+	Font Color	Cor da Fonte
+	Font Dialog	Caixa de diálogo Fonte
+	Font Size	Tamanho da Fonte
+	Footnote Reference	Referência de nota de rodapé
+	Footnote Text	Texto de nota de rodapé
+	Footnote and Endnote	Nota de Rodapé e Nota de Fim
+	For which item:	Para qual item:
+	Format Page Numbers	Formatar Números de Página
+	Format Page Numbers…	Formatar Números de Página…
+	Format Painter	Pincel de Formatação
+	Full Screen	Tela Inteira
+	GB/T 7714	GB/T 7714
+	GOST (name sort)	GOST (ordenação por Nome)
+	GOST (title sort)	GOST (ordenação por Título)
+	Glow Colors	Cores do Brilho
+	Grave	Acento grave
+	Greek Letters	Letras gregas
+	Greeting Line	Linha de Saudação
+	Greeting\nLine	Linha de\nSaudação
+	Grid Table 1 Light	Tabela de grade 1 clara
+	Grid Table 4 – Blue	Tabela de grade 4 – Azul
+	Grid Table 4 – Green	Tabela de grade 4 – Verde
+	Grid Table 4 – Orange	Tabela de grade 4 – Laranja
+	Grid Table 4 – Purple	Tabela de grade 4 – Roxo
+	Grouping Character Above	Caractere de agrupamento acima
+	Grouping Character Below	Caractere de agrupamento abaixo
+	Grow Font 1 Point	Aumentar Fonte em 1 Ponto
+	Hanging Indent	Recuo Deslocado
+	Harvard (Anglia)	Harvard (Anglia)
+	Hat	Circunflexo
+	Header & Footer	Cabeçalho e Rodapé
+	Header Row	Linha de Cabeçalho
+	Header/Footer Position	Posição do Cabeçalho/Rodapé
+	Heading	Título
+	Heading text	Texto do título
+	Hide Ink	Ocultar Tinta
+	Hide Quick Access Toolbar	Ocultar a barra de ferramentas de acesso rápido
+	Hide White Space	Ocultar Espaço em Branco
+	Highlight Merge Fields	Realçar Campos de Mesclagem
+	Highlight\nMerge Fields	Realçar Campos\nde Mesclagem
+	History already kept:	Histórico já guardado:
+	History folder:	Pasta do histórico:
+	Home	Página Inicial
+	Horizontal Line	Linha Horizontal
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Os arquivos .aff e .dic do Hunspell nesta pasta (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) são priorizados em relação aos do sistema.
+	Hyperbolic Cosecant Function	Função cossecante hiperbólica
+	Hyperbolic Cosine Function	Função cosseno hiperbólico
+	Hyperbolic Cotangent Function	Função cotangente hiperbólica
+	Hyperbolic Functions	Funções hiperbólicas
+	Hyperbolic Secant Function	Função secante hiperbólica
+	Hyperbolic Sine Function	Função seno hiperbólico
+	Hyperbolic Tangent Function	Função tangente hiperbólica
+	Hyperlink	Hiperlink
+	Hyphenation Options…	Opções de Hifenização…
+	Hypotenuse	Hipotenusa
+	IEEE	IEEE
+	ISO 690 (author-date)	ISO 690 (autor-data)
+	ISO 690 (numerical)	ISO 690 (numérico)
+	Icon Color	Cor do ícone
+	Identity Matrices	Matrizes identidade
+	Immersive Reader	Leitor Imersivo
+	Immersive\nReader	Leitor\nImersivo
+	Imported 1 source	1 fonte importada
+	Imported {n} sources	{n} fontes importadas
+	Include level number from:	Incluir número do nível de:
+	Increase Font Size	Aumentar Tamanho da Fonte
+	Increase Indent	Aumentar Recuo
+	Indents and Spacing	Recuos e Espaçamento
+	Index Heading	Título de índice
+	Index {n}	Índice {n}
+	Ink Replay	Reproduzir Tinta
+	Ink to Shape	Tinta em Forma
+	Ink to\nMath	Tinta para\nEquação
+	Ink to\nShape	Tinta para\nForma
+	Ink\nReplay	Reproduzir\nTinta
+	Input Format	Formato de Entrada
+	Insert Above	Inserir Acima
+	Insert Below	Inserir Abaixo
+	Insert Caption	Inserir Legenda
+	Insert Caption…	Inserir Legenda…
+	Insert Chart	Inserir Gráfico
+	Insert Citation	Inserir Citação
+	Insert Date Field	Inserir Campo de Data
+	Insert Endnote	Inserir Nota de Fim
+	Insert Footnote	Inserir Nota de Rodapé
+	Insert Hyperlink	Inserir Hiperlink
+	Insert Index	Inserir Índice
+	Insert Left	Inserir à Esquerda
+	Insert Merge Field	Inserir Campo de Mesclagem
+	Insert Merge\nField	Inserir Campo\nde Mesclagem
+	Insert New Equation	Inserir Nova Equação
+	Insert Page Field	Inserir Campo de Página
+	Insert Right	Inserir à Direita
+	Insert Shapes	Inserir Formas
+	Insert Structure	Inserir Estrutura
+	Insert Symbol	Inserir Símbolo
+	Insert Table	Inserir Tabela
+	Insert Table of Authorities	Inserir Índice de Autoridades
+	Insert Table of Figures	Inserir Índice de Ilustrações
+	Insert Table…	Inserir Tabela…
+	Insert Time Field	Inserir Campo de Hora
+	Insert\nAbove	Inserir\nAcima
+	Insert\nCaption	Inserir\nLegenda
+	Insert\nCitation	Inserir\nCitação
+	Insert\nFootnote	Inserir\nNota de Rodapé
+	Insertions and Deletions	Inserções e Exclusões
+	Inside Borders	Bordas Internas
+	Inside:	Interna:
+	Inspect Document	Inspecionar Documento
+	Inspect Styles at Selection	Inspecionar Estilos na Seleção
+	Integral of e^(−x²)	Integral de e^(−x²)
+	Integral with Limits	Integral com limites
+	Integral with Stacked Limits	Integral com limites empilhados
+	Integrals	Integrais
+	Intense Quote	Citação intensa
+	Intense Reference	Referência intensa
+	Interface Theme	Tema da Interface
+	Intersection	Interseção
+	Intersection with Limits	Interseção com limites
+	Intersection with Lower Limit	Interseção com limite inferior
+	Intersection with Subscript-Superscript Limits	Interseção com limites subscrito e sobrescrito
+	Inverse Cosecant Function	Função cossecante inversa
+	Inverse Cosine Function	Função cosseno inverso
+	Inverse Cotangent Function	Função cotangente inversa
+	Inverse Functions	Funções inversas
+	Inverse Hyperbolic Cosecant Function	Função cossecante hiperbólica inversa
+	Inverse Hyperbolic Cosine Function	Função cosseno hiperbólico inverso
+	Inverse Hyperbolic Cotangent Function	Função cotangente hiperbólica inversa
+	Inverse Hyperbolic Functions	Funções hiperbólicas inversas
+	Inverse Hyperbolic Secant Function	Função secante hiperbólica inversa
+	Inverse Hyperbolic Sine Function	Função seno hiperbólico inverso
+	Inverse Hyperbolic Tangent Function	Função tangente hiperbólica inversa
+	Inverse Secant Function	Função secante inversa
+	Inverse Sine Function	Função seno inverso
+	Inverse Tangent Function	Função tangente inversa
+	Journal	Periódico
+	Justification of a display equation	Alinhamento de uma equação em linha própria
+	Keep Lines Together	Manter Linhas Juntas
+	Keep Text Only	Manter Somente o Texto
+	Keep both	Manter as duas
+	Keep both saves this version as a copy beside the other.	Manter as duas salva esta versão como uma cópia ao lado da outra.
+	Keep this version	Manter esta versão
+	Keep with Next	Manter com o Próximo
+	Label changes with:	Identificar alterações com:
+	Language Preferences…	Preferências de Idioma…
+	Lasso Select	Seleção com Laço
+	Last Column	Última Coluna
+	Layout Summary	Resumo do Layout
+	Leave Equation	Sair da Equação
+	Leave it where it is	Deixar onde está
+	Left Arrow with Text Above	Seta para a esquerda com texto acima
+	Left Arrow with Text Below	Seta para a esquerda com texto abaixo
+	Left Border	Borda Esquerda
+	Left Bracket Twice	Dois colchetes de abertura
+	Left Margin	Margem Esquerda
+	Left Right Arrow Above	Seta bidirecional acima
+	Left Right Arrow with Text Above	Seta bidirecional com texto acima
+	Left Right Arrow with Text Below	Seta bidirecional com texto abaixo
+	Left Subscript-Superscript	Subscrito e sobrescrito à esquerda
+	Leftwards Arrow Above	Seta para a esquerda acima
+	Leftwards Harpoon Above	Arpão para a esquerda acima
+	Legal   8.50" × 14.00"	Ofício   8,50" × 14,00"
+	Letter   8.50" × 11.00"	Carta   8,50" × 11,00"
+	Letter headings	Cabeçalhos de letras
+	Letter-Like Symbols	Símbolos semelhantes a letras
+	Level 5	Nível 5
+	Level 6	Nível 6
+	Level 7	Nível 7
+	Level 8	Nível 8
+	Level 9	Nível 9
+	Limit	Limite
+	Limit Example	Exemplo de limite
+	Limit and	Limite e
+	Line Break	Quebra de Linha
+	Line End	Fim da Linha
+	Line Number	Número de linha
+	Line Numbering Options…	Opções de Numeração de Linhas…
+	Line Numbers	Números de Linha
+	Line Spacing	Espaçamento entre Linhas
+	Line Spacing Options…	Opções de Espaçamento…
+	Line Start	Início da Linha
+	Line and Page Breaks	Quebras de Linha e de Página
+	Line and Paragraph Spacing	Espaçamento entre Linhas e Parágrafos
+	Line breaking	Quebra de linha
+	Linear Fraction	Fração linear
+	Lines added	Linhas Adicionadas
+	Lines deleted	Linhas Excluídas
+	Link to Previous	Vincular ao Anterior
+	Linux	Linux
+	List Definition	Definição da Lista
+	List Paragraph	Parágrafo da lista
+	List Table 3 – Blue	Tabela de lista 3 – Azul
+	List Table 3 – Green	Tabela de lista 3 – Verde
+	List Table 3 – Orange	Tabela de lista 3 – Laranja
+	List Table 3 – Purple	Tabela de lista 3 – Roxo
+	Load System Installed Fonts…	Carregar fontes instaladas pelo sistema…
+	Local recovery is unavailable or still loading.	A recuperação local não está disponível ou ainda está carregando.
+	Lock Fields	Bloquear Campos
+	Log	logaritmo
+	Logarithm	Logaritmo
+	Logarithm with Base	Logaritmo com base
+	Logical AND	E lógico
+	Logical AND with Limits	E lógico com limites
+	Logical OR	OU lógico
+	Logical OR with Limits	OU lógico com limites
+	MLA	MLA
+	Mac	Mac
+	Made from the author and year when empty	Quando estiver vazio, será formado pelo autor e pelo ano
+	Mail Merge	Mala Direta
+	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Aumenta ou diminui a faixa de opções. A mesma escala vale para os menus e as caixas de diálogo. A opção Automático segue a escala de exibição do sistema. Em 100%, cada ponto equivale a um pixel da tela. O zoom do documento é separado.
+	Manage Sources	Gerenciar Fontes Bibliográficas
+	Manage Styles	Gerenciar Estilos
+	Manage Styles…	Gerenciar Estilos…
+	Manual Hyphenation	Hifenização Manual
+	Many pages	Várias Páginas
+	Mark Citation	Marcar Citação
+	Mark Entry	Marcar Entrada
+	Mark Entry…	Marcar Entrada…
+	Mark Index Entry	Marcar Entrada de Índice
+	Mark\nCitation	Marcar\nCitação
+	Mark\nEntry	Marcar\nEntrada
+	Match Fields	Coincidir Campos
+	Matrices with Brackets	Matrizes entre delimitadores
+	Maximum Example	Exemplo de máximo
+	Measured By	Medido por
+	Merge Cells	Mesclar Células
+	Merge Formatting	Mesclar Formatação
+	Merge Record #	Nº do Registro de Mesclagem
+	Midline Dots	Reticências centralizadas
+	Minus Equal	Menos igual
+	Mirror margins	Margens espelhadas
+	Modify Style	Modificar Estilo
+	Modify Table Style	Modificar Estilo de Tabela
+	More Columns…	Mais Colunas…
+	More Commands…	Mais comandos…
+	More Symbols…	Mais Símbolos…
+	More templates →	Mais Modelos →
+	Move Down	Mover para Baixo
+	Move Paragraph Down	Mover Parágrafo para Baixo
+	Move Paragraph Up	Mover Parágrafo para Cima
+	Move Past\nCitation	Mover para Depois\nda Citação
+	Move Selected Ink	Mover a Tinta Selecionada
+	Move Up	Mover para Cima
+	Move in Equation	Mover na Equação
+	Move it there	Mover para lá
+	Move or Resize	Mover ou Redimensionar
+	Move with Text	Mover com o Texto
+	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	Os objetos movidos se ajustam às bordas e ao centro da página, às margens e a outros objetos. Mantenha Alt pressionada para mover livremente.
+	Multilevel List	Lista de Vários Níveis
+	Multilevel List Library	Biblioteca de Listas de Vários Níveis
+	Multiple Pages	Várias Páginas
+	Natural Logarithm	Logaritmo natural
+	Navigation Pane	Painel de Navegação
+	Negated Relations	Relações negadas
+	New Comment	Novo Comentário
+	New Drawing Canvas	Nova Tela de Desenho
+	New Entry	Nova Entrada
+	New Group	Novo grupo
+	New Label	Novo Rótulo
+	New Label…	Novo Rótulo…
+	New Paragraph	Novo Parágrafo
+	New Style…	Novo Estilo…
+	New Tab	Nova guia
+	New Table Style	Novo Estilo de Tabela
+	New Table Style…	Novo Estilo de Tabela…
+	New Window	Nova Janela
+	New from Template	Novo a partir de Modelo
+	New\nComment	Novo\nComentário
+	New\nWindow	Nova\nJanela
+	Next Change	Próxima Alteração
+	Next Comment	Próximo Comentário
+	Next Field	Próximo Campo
+	Next Footnote	Próxima Nota de Rodapé
+	Next Page	Próxima Página
+	Next Record	Próximo Registro
+	Next Section	Próxima Seção
+	No Border	Sem Borda
+	No Color	Sem Cor
+	No Fill	Sem Preenchimento
+	No Glow	Sem Brilho
+	No Markup	Sem Marcação
+	No Outline	Sem Contorno
+	No Paragraph Space	Sem Espaço entre Parágrafos
+	No Reflection	Sem Reflexo
+	No Shadow	Sem Sombra
+	No Soft Edges	Sem Bordas Suaves
+	No Transform	Sem Transformação
+	No items to show.	Não há itens para mostrar.
+	No new sources in that file	Não há fontes novas nesse arquivo
+	No recovery copies.	Não há cópias de recuperação.
+	No templates match your search.	Nenhum modelo corresponde à sua pesquisa.
+	No versions yet.	Ainda não há versões.
+	No words yet. Add to Dictionary on a misspelled word puts it here.	Ainda não há palavras. Use Adicionar ao dicionário em uma palavra com erro para incluí-la aqui.
+	No-Width Non Break	Sem largura, sem quebra
+	Normal Indent	Recuo normal
+	Normal Table	Tabela normal
+	Normal Text	Texto Normal
+	Normal probability density	Densidade de probabilidade normal
+	Not reachable now; brought up to date when it is back:	Inacessível agora; será atualizada quando voltar:
+	Not set: the settings folder	Não definida: a pasta de configurações
+	Not used by any command	Não usado por nenhum comando
+	Nothing of this type in the document.	Não há nada deste tipo no documento.
+	Number of the page the field sits on	O número da página em que o campo está
+	Number of the section the field sits in	O número da seção em que o campo está
+	Number the equation; the number sits at the right margin (or type # then the number)	Numerar a equação; o número fica na margem direita (ou digite # e o número)
+	Odd Banded Columns	Colunas em Tiras Ímpares
+	Odd Banded Rows	Linhas em Tiras Ímpares
+	Odd Page	Página Ímpar
+	One Page	Uma Página
+	One half	Um meio
+	One-sided	Somente um lado
+	Only label and number	Somente rótulo e número
+	Open the other version	Abrir a outra versão
+	Open version	Abrir versão
+	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	A partir de agora, o WordCraft abrirá arquivos .docx, .doc, .rtf e .odt e modelos do Word.
+	Operator Structures	Estruturas de operadores
+	Operators	Operadores
+	Optional Hyphen	Hífen Opcional
+	Ordinals (1st) as superscript	Ordinais (1º) como sobrescrito
+	Other Large Operators	Outros operadores grandes
+	Other location…	Outro local…
+	Other styles and their TOC level:	Outros estilos e seus níveis no sumário:
+	Outline	Estrutura de Tópicos
+	Outline Level	Nível de Tópicos
+	Outline State	Estado da Estrutura de Tópicos
+	Outline Tools	Ferramentas de Estrutura de Tópicos
+	Outlining	Estrutura de Tópicos
+	Outside Borders	Bordas Externas
+	Outside:	Externa:
+	Outward Brackets	Colchetes invertidos
+	Overbar	Barra acima
+	Overbars and Underbars	Barras acima e abaixo
+	Overbrace	Chave acima
+	Page Background	Plano de Fundo da Página
+	Page Border	Borda da Página
+	Page Borders	Bordas da Página
+	Page Break	Quebra de Página
+	Page Break Before	Quebra de Página Antes
+	Page Breaks	Quebras de Página
+	Page Color	Cor da Página
+	Page Down	Página Abaixo
+	Page Movement	Movimentação entre Páginas
+	Page Number	Número de Página
+	Page Setup	Configurar Página
+	Page Up	Página Acima
+	Page Width	Largura da Página
+	Page number	Número da página
+	Page\nBorders	Bordas da\nPágina
+	Page\nColor	Cor da\nPágina
+	Page\nNumber	Número da\nPágina
+	Paragraph Character	Caractere de parágrafo
+	Paragraph Details	Detalhes do Parágrafo
+	Paragraph Down	Parágrafo Abaixo
+	Paragraph Settings	Configurações do Parágrafo
+	Paragraph Spacing	Espaçamento entre Parágrafos
+	Paragraph Up	Parágrafo Acima
+	Parentheses	Parênteses
+	Parentheses with Separator	Parênteses com separador
+	Partial Differential	Diferencial parcial
+	Paste All	Colar Tudo
+	Paste Clipboard Item	Colar Item da Área de Transferência
+	Paste Formatting	Colar Formatação
+	Paste Special	Colar Especial
+	Paste Special…	Colar Especial…
+	Phonetic Guide	Guia Fonético
+	Pi Over 2	Pi sobre 2
+	Pick a custom group (New Group makes one)	Escolha um grupo personalizado (Novo grupo cria um)
+	Picture Border	Borda da Imagem
+	Picture Content Control	Controle de Conteúdo de Imagem
+	Picture Format	Formato da Imagem
+	Picture Styles	Estilos de Imagem
+	Place in This Document	Local neste documento
+	Plain Table 1	Tabela simples 1
+	Plain Text Content Control	Controle de Conteúdo de Texto sem Formatação
+	Plus Equal	Mais igual
+	Power series of (1+x)ⁿ	Série de potências de (1+x)ⁿ
+	Preview Results	Visualizar Resultados
+	Preview\nResults	Visualizar\nResultados
+	Previous Change	Alteração Anterior
+	Previous Comment	Comentário Anterior
+	Previous Field	Campo Anterior
+	Previous Record	Registro Anterior
+	Previous Section	Seção Anterior
+	Previous version	Versão anterior
+	Print Layout	Layout de Impressão
+	Print Markup	Imprimir Marcação
+	Print\nLayout	Layout de\nImpressão
+	Privacy Options	Opções de Privacidade
+	Privacy Settings	Configurações de privacidade
+	Product	Produtório
+	Product of A	Produtório de A
+	Product with Limits	Produtório com limites
+	Product with Lower Limit	Produtório com limite inferior
+	Product with Subscript-Superscript Limits	Produtório com limites subscrito e sobrescrito
+	Products and Coproducts	Produtórios e coprodutos
+	Proofing	Revisor de Texto
+	Proofing Issues	Problemas do Revisor de Texto
+	Protect Document	Proteger Documento
+	Put the default commands back on the Quick Access Toolbar?	Colocar de volta os comandos padrão na barra de ferramentas de acesso rápido?
+	Quadratic Root	Raízes da equação do segundo grau
+	Quick Access Toolbar	Barra de ferramentas de acesso rápido
+	Quick Parts	Partes Rápidas
+	Quick Tables	Tabelas Rápidas
+	Quote	Citação
+	Radical with Degree	Radical com índice
+	Radicals	Radicais
+	Read Aloud	Ler em Voz Alta
+	Read Mode	Modo de Leitura
+	Read\nAloud	Ler em\nVoz Alta
+	Read\nMode	Modo de\nLeitura
+	Reading Column Width	Largura da Coluna de Leitura
+	Reading Line Spacing	Espaçamento entre Linhas na Leitura
+	Reading Mode	Modo de Leitura
+	Reading Text Size	Tamanho do Texto na Leitura
+	Reads the clipboard's rich text and keeps its formatting.	Lê o texto formatado da área de transferência e mantém a formatação.
+	Reads the clipboard's web content and keeps its formatting.	Lê o conteúdo da Web da área de transferência e mantém a formatação.
+	Recent documents to show:	Documentos recentes a exibir:
+	Recipient List	Lista de Destinatários
+	Recolor Selected Ink	Mudar a Cor da Tinta Selecionada
+	Record Macro	Gravar Macro
+	Recover Unsaved Documents	Recuperar Documentos Não Salvos
+	Recover documents	Recuperar documentos
+	Recovery copy	Cópia de recuperação
+	Recovery is disabled while this document has a password.	A recuperação fica desativada enquanto este documento tiver senha.
+	Reduce Hanging Indent	Reduzir Recuo Deslocado
+	Reference type:	Tipo de referência:
+	Registered	Marca registrada
+	Reject All Changes	Rejeitar Todas as Alterações
+	Reject Change	Rejeitar Alteração
+	Remove Added Font	Remover Fonte Adicionada
+	Remove Background	Remover Plano de Fundo
+	Remove Content Control	Remover Controle de Conteúdo
+	Remove Footer	Remover Rodapé
+	Remove Header	Remover Cabeçalho
+	Remove Hyperlink	Remover Hiperlink
+	Remove Password	Remover Senha
+	Remove Pen	Remover Caneta
+	Remove Space After Paragraph	Remover Espaço Depois do Parágrafo
+	Remove Table of Contents	Remover Sumário
+	Remove Watermark	Remover Marca-d'água
+	Remove from Quick Access Toolbar	Remover da barra de ferramentas de acesso rápido
+	Remove the space before the punctuation	Remova o espaço antes da pontuação
+	Rename Document	Renomear Documento
+	Rename Style	Renomear Estilo
+	Repeat Header Rows	Repetir Linhas de Cabeçalho
+	Repeating Section Content Control	Controle de Conteúdo de Seção Repetida
+	Replace All	Substituir Tudo
+	Replace Document Text	Substituir Texto do Documento
+	Researcher needs an online service; WordCraft keeps your documents offline.	O Pesquisador precisa de um serviço conectado à Internet. O WordCraft mantém seus documentos sem conexão.
+	Reset Character Formatting	Redefinir Formatação de Caracteres
+	Reset Crop	Redefinir Corte
+	Reset Graphic	Redefinir elemento gráfico
+	Reset Paragraph Formatting	Redefinir Formatação de Parágrafo
+	Reset Picture	Redefinir Imagem
+	Reset\nGraphic	Redefinir\nelemento gráfico
+	Resize Table by Dragging	Redimensionar Tabela Arrastando
+	Resolve Save Conflict	Resolver conflito de salvamento
+	Restart Each Page	Reiniciar a Cada Página
+	Restart Each Section	Reiniciar a Cada Seção
+	Restore opens an unsaved copy. Your original file stays unchanged.	Restaurar abre uma cópia não salva. Seu arquivo original não é alterado.
+	Restrict Editing	Restringir Edição
+	Restrict\nEditing	Restringir\nEdição
+	Reviewing Pane	Painel de Revisão
+	Reviewing — edits become suggestions	Revisão: as edições viram sugestões
+	Ribbon	Faixa de opções
+	Ribbon and Quick Access Toolbar:	Faixa de opções e barra de ferramentas de acesso rápido:
+	Ribbon tabs	Guias da faixa de opções
+	Rich Text Content Control	Controle de Conteúdo de Texto Formatado
+	Rich Text Format (RTF)	Formato RTF
+	Right Arrow with Text Above	Seta para a direita com texto acima
+	Right Arrow with Text Below	Seta para a direita com texto abaixo
+	Right Border	Borda Direita
+	Right Bracket Twice	Dois colchetes de fechamento
+	Right Margin	Margem Direita
+	Right-to-Left Section	Seção da Direita para a Esquerda
+	Right-to-Left Table	Tabela da Direita para a Esquerda
+	Rightwards Arrow Above	Seta para a direita acima
+	Rightwards Harpoon Above	Arpão para a direita acima
+	Roots of ax²+bx+c	Raízes de ax²+bx+c
+	Rotate Left 90°	Girar 90° para a Esquerda
+	Rotate Right 90°	Girar 90° para a Direita
+	Rows & Columns	Linhas e Colunas
+	SAMPLE	AMOSTRA
+	SIST02	SIST02
+	Save a copy	Salvar uma cópia
+	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	Salve uma cópia em outro formato. A impressão usa um PDF que pode ser impresso em qualquer visualizador.
+	Save as Template	Salvar como Modelo
+	Save documents	Salvar Documentos
+	Save it here again	Salvar novamente aqui
+	Save the document to start its version history.	Salve o documento para iniciar o histórico de versões.
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Salve o documento para ativar o salvamento automático (o WordCraft não conseguiu verificar este arquivo no disco)
+	Save to Cloud	Salvar na nuvem
+	Saved a copy of the previous version as {path}	Cópia da versão anterior salva como {path}
+	Scale Drawing	Dimensionar Desenho
+	Scale to paper size	Ajustar ao tamanho do papel
+	Scripts	Alfabetos matemáticos
+	Search Commands	Pesquisar Comandos
+	Search commands and help	Pesquisar Comandos e Ajuda
+	Search document	Pesquisar no Documento
+	Secant Function	Função secante
+	Section Breaks	Quebras de Seção
+	Section Character	Caractere de seção
+	Section Properties	Propriedades da Seção
+	Select All	Selecionar Tudo
+	Select Cell	Selecionar Célula
+	Select Heading and Content	Selecionar Título e Conteúdo
+	Select Line	Selecionar Linha
+	Select Objects	Selecionar Objetos
+	Select Paragraph	Selecionar Parágrafo
+	Select Range	Selecionar Intervalo
+	Select Recipients	Selecionar Destinatários
+	Select Row	Selecionar Linha
+	Select Sentence	Selecionar Frase
+	Select Table	Selecionar Tabela
+	Select Text	Selecionar Texto
+	Select Text with Similar Formatting	Selecionar Texto com Formatação Semelhante
+	Select Word	Selecionar Palavra
+	Select a place in this document:	Selecione um local neste documento:
+	Select recipients first to match their fields.	Selecione primeiro os destinatários para associar os campos.
+	Select\nRecipients	Selecionar\nDestinatários
+	Selected Fields	Campos Selecionados
+	Selection Pane	Painel de Seleção
+	Send Backward	Enviar para Trás
+	Set As Default	Definir como Padrão
+	Set Caret	Definir Ponto de Inserção
+	Set Character Formatting	Definir Formatação de Caracteres
+	Set Date	Definir Data
+	Set Equation	Definir Equação
+	Set Numbering Value	Definir Valor da Numeração
+	Set Paragraph Formatting	Definir Formatação de Parágrafo
+	Set Proofing Language…	Definir Idioma de Revisão…
+	Set as Default	Definir como Padrão
+	Setting:	Definição:
+	Shape Effects	Efeitos de Forma
+	Show All Levels	Mostrar Todos os Níveis
+	Show Comments	Mostrar Comentários
+	Show Discord button in the title bar	Mostrar o botão do Discord na barra de título
+	Show First Line Only	Mostrar somente a primeira linha
+	Show KeyTips (Alt or F10)	Mostrar Dicas de Teclas (Alt ou F10)
+	Show Level	Mostrar Nível
+	Show Level 1	Mostrar Nível 1
+	Show Level 2	Mostrar Nível 2
+	Show Level 3	Mostrar Nível 3
+	Show Level 4	Mostrar Nível 4
+	Show Level 5	Mostrar Nível 5
+	Show Level 6	Mostrar Nível 6
+	Show Level 7	Mostrar Nível 7
+	Show Level 8	Mostrar Nível 8
+	Show Level 9	Mostrar Nível 9
+	Show Markup	Mostrar Marcação
+	Show Notes	Mostrar Notas
+	Show Quick Access Toolbar	Mostrar a barra de ferramentas de acesso rápido
+	Show Text Formatting	Mostrar Formatação do Texto
+	Show account picture in the title bar	Mostrar a foto da conta na barra de título
+	Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged.	Mostra os documentos com as cores invertidas, como em Exibir › Alternar modos. Salvar, imprimir e os PDFs não mudam.
+	Show group titles	Mostrar títulos de grupo
+	Show or Hide Style	Mostrar ou Ocultar Estilo
+	Show the equation in the line of text	Mostrar a equação na linha do texto
+	Show the equation on a line of its own	Mostrar a equação em uma linha própria
+	Show the previous version again	Mostrar de novo a versão anterior
+	Show what changed since this version	Mostrar o que mudou desde esta versão
+	Show\nComments	Mostrar\nComentários
+	Shows items of equal weight as blocks in rows.	Mostra itens de igual importância como blocos em linhas.
+	Shrink Font 1 Point	Diminuir Fonte em 1 Ponto
+	Side to Side	Lado a Lado
+	Side\nto Side	Lado\na Lado
+	Sides of a right triangle	Lados de um triângulo retângulo
+	Signature Line	Linha de Assinatura
+	Sine Function	Função seno
+	Sine and cosine series of f(x)	Série de senos e cossenos de f(x)
+	Sine theta	Seno de theta
+	Single Brackets	Delimitadores simples
+	Single Left Angle	Colchete angular de abertura
+	Single Left Bar	Barra de abertura
+	Single Left Brace	Chave de abertura
+	Single Left Bracket	Colchete de abertura
+	Single Left Parenthesis	Parêntese de abertura
+	Single Right Brace	Chave de fechamento
+	Single Right Bracket	Colchete de fechamento
+	Single Right Parenthesis	Parêntese de fechamento
+	Single Spacing	Espaçamento Simples
+	Skewed Fraction	Fração inclinada
+	Skip Record If	Ignorar Registro se
+	Skip Record If…	Ignorar Registro se…
+	Small Caps	Versalete
+	Small caps	Versalete
+	Small change	Pequena variação
+	Soft Edges	Bordas Suaves
+	Sort Recipients	Classificar Destinatários
+	Source Manager	Gerenciador de Fontes
+	Sparse Matrices	Matrizes esparsas
+	Spelling & Grammar	Ortografia e Gramática
+	Spelling &\nGrammar	Ortografia e\nGramática
+	Spelling Suggestions	Sugestões de Ortografia
+	Split Cells	Dividir Células
+	Split Table	Dividir Tabela
+	Square Root	Raiz quadrada
+	Square Root with Degree	Raiz com índice
+	Square Union	União quadrada
+	Stack Object	Objeto empilhado
+	Stack Object (Three)	Objeto empilhado (três)
+	Stacked Fraction	Fração empilhada
+	Stacked, no bar	Empilhada, sem barra
+	Standard blue	Azul padrão
+	Start Mail Merge	Iniciar Mala Direta
+	Start Mail\nMerge	Iniciar Mala\nDireta
+	Statement   5.50" × 8.50"	Declaração   5,50" × 8,50"
+	Status Bar	Barra de Status
+	Stop Protection	Parar Proteção
+	Structure Actions	Ações de Estrutura
+	Style Inspector	Inspetor de Estilos
+	Style Set	Conjunto de Estilos
+	Style: APA	Estilo: APA
+	Styles Pane	Painel de Estilos
+	Subscript-Superscript	Subscrito-sobrescrito
+	Subscripts and Superscripts	Subscritos e sobrescritos
+	Subtitle	Subtítulo
+	Sum of cosines	Soma de cossenos
+	Sum or difference of sines	Soma ou diferença de senos
+	Summation	Somatório
+	Summation from 0 to n	Somatório de 0 a n
+	Summation over binomials	Somatório de binomiais
+	Summation with Limits	Somatório com limites
+	Summation with Lower Limit	Somatório com limite inferior
+	Summation with Subscript Limit	Somatório com limite subscrito
+	Summation with Subscript-Superscript Limits	Somatório com limites subscrito e sobrescrito
+	Summations	Somatórios
+	Surface Integral	Integral de superfície
+	Surface Integral with Limits	Integral de superfície com limites
+	Surface Integral with Stacked Limits	Integral de superfície com limites empilhados
+	Switch Modes	Alternar Modos
+	Switch\nModes	Alternar\nModos
+	TOA Heading	Título do índice de autoridades
+	TOC Heading	Título do sumário
+	Table Column Width	Largura da Coluna da Tabela
+	Table Design	Design da Tabela
+	Table Grid	Grade da tabela
+	Table Layout	Layout da Tabela
+	Table Properties	Propriedades da Tabela
+	Table Properties…	Propriedades da Tabela…
+	Table Row Height	Altura da Linha da Tabela
+	Table Style Options	Opções de Estilo de Tabela
+	Table Styles	Estilos de Tabela
+	Table of Authorities	Índice de Autoridades
+	Table of Contents Options	Opções do Sumário
+	Table of Contents Styles	Estilos do Sumário
+	Table of Figures	Índice de figuras
+	Tabloid   11.00" × 17.00"	Tabloide   11,00" × 17,00"
+	Tangent Function	Função tangente
+	Tangent formula	Fórmula da tangente
+	Text Box	Caixa de Texto
+	Text Direction	Direção do Texto
+	Text Effects	Efeitos de Texto
+	Text Effects and Typography	Efeitos de Texto e Tipografia
+	Text Fill	Preenchimento do Texto
+	Text Highlight Color	Cor do Realce do Texto
+	Text Outline	Contorno do Texto
+	Text Pane	Painel de Texto
+	Text Wrapping	Quebra Automática de Texto
+	Text from File	Texto de Arquivo
+	Text over Colon Equal	Texto sobre dois-pontos igual
+	Text over Equal	Texto sobre igual
+	Text\nBox	Caixa de\nTexto
+	Text\nDirection	Direção do\nTexto
+	The number must be a divisor of {max}.	O número deve ser um divisor de {max}.
+	The spelling and grammar check is complete.	A verificação de ortografia e gramática foi concluída.
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Não foi possível ler o dicionário ortográfico de {language}, então o texto não é verificado. Arquivo: {file}. Motivo: {reason}
+	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	A caixa de diálogo de arquivos do sistema não está disponível, então o WordCraft mostra a sua própria. Para usar a caixa do sistema, instale um portal de seleção de arquivos (como xdg-desktop-portal-gtk) ou o zenity.
+	These marks show even when Show/Hide ¶ is off.	Estas marcas aparecem mesmo quando Mostrar/Ocultar ¶ está desativado.
+	This cannot be undone. Your original file stays unchanged.	Não é possível desfazer esta ação. O arquivo original permanece inalterado.
+	This document has no bookmarks.	Este documento não tem indicadores.
+	This is a previous version. Restore it or save a copy to make changes.	Esta é uma versão anterior. Restaure-a ou salve uma cópia para fazer alterações.
+	Tilde	Til
+	Title Bar	Barra de Título
+	Toggle Check Box	Alternar Caixa de Seleção
+	Toggle Field Codes	Alternar Códigos de Campo
+	Toggle Unicode Character	Alternar Caractere Unicode
+	Top Border	Borda Superior
+	Top Margin	Margem Superior
+	Top of Page	Topo da Página
+	Top of the Document	Início do documento
+	Total Row	Linha de Totais
+	Track Changes	Controlar Alterações
+	Track Changes Options	Opções de Controle de Alterações
+	Track Changes: On	Controlar Alterações: Ativado
+	Track formatting	Controlar Formatação
+	Track\nChanges	Controlar\nalterações
+	Track\nChanges ✓	Controlar\nalterações ✓
+	Trigonometric Functions	Funções trigonométricas
+	Triple Dot	Três pontos
+	Triple Integral	Integral tripla
+	Triple Integral with Limits	Integral tripla com limites
+	Triple Integral with Stacked Limits	Integral tripla com limites empilhados
+	Trust Center	Central de Confiabilidade
+	Turabian	Turabian
+	Turn on AutoSave by default	Ativar o salvamento automático por padrão
+	Type Character Code	Digitar Código de Caractere
+	Type a New List…	Digitar uma Nova Lista…
+	Type a command, e.g. "insert table"	Digite um comando, por exemplo “inserir tabela”
+	Type a page number, or +2 / -1.	Digite um número de página, ou +2 / -1.
+	Type equations in LaTeX	Digitar equações em LaTeX
+	Type equations in the linear format (UnicodeMath)	Digitar equações no formato linear (UnicodeMath)
+	Type in Equation	Digitar na Equação
+	Type normal (non-math) text in the equation	Digitar texto normal (não matemático) na equação
+	Type the categories down the side and a column of values per series.	Digite as categorias na lateral e uma coluna de valores para cada série.
+	URGENT	URGENTE
+	Underbar	Barra abaixo
+	Underbrace	Chave abaixo
+	Undo Actions	Desfazer Ações
+	Undo History	Histórico de Desfazer
+	Union of intersections	União de interseções
+	Union with Limits	União com limites
+	Union with Lower Limit	União com limite inferior
+	Union with Plus	União com sinal de mais
+	Union with Subscript-Superscript Limits	União com limites subscrito e sobrescrito
+	Unions and Intersections	Uniões e interseções
+	Unlink Fields	Desvincular Campos
+	Unlink\nCitations	Desvincular\nCitações
+	Unlock Fields	Desbloquear Campos
+	Up Diagonal Dots	Reticências diagonais ascendentes
+	Update Field	Atualizar Campo
+	Update Index	Atualizar Índice
+	Update Styles from Template	Atualizar Estilos a Partir do Modelo
+	Update Table	Atualizar Sumário
+	Update Table of Figures	Atualizar Índice de Ilustrações
+	Use "a" before a consonant sound	Use "a" antes de som consonantal
+	Use "an" before a vowel sound	Use "an" antes de som vocálico
+	Use an Existing List…	Usar uma Lista Existente…
+	Use the settings folder	Usar a pasta de configurações
+	User Name	Nome de Usuário
+	Vector A	Vetor A
+	Vector AB	Vetor AB
+	Version History	Histórico de Versões
+	Version history	Histórico de versões
+	Version history is kept by the desktop app.	O histórico de versões fica no aplicativo para computador.
+	Vertical Bars	Barras verticais
+	Vertical Dots	Reticências verticais
+	View Alt Text…	Exibir Texto Alternativo…
+	View Gridlines	Exibir Linhas de Grade
+	Volume Integral	Integral de volume
+	Volume Integral with Limits	Integral de volume com limites
+	Volume Integral with Stacked Limits	Integral de volume com limites empilhados
+	Wait for the print job to finish submitting before closing.	Aguarde o envio do trabalho de impressão terminar antes de fechar.
+	Where should AutoSave keep this document?	Onde o salvamento automático deve manter este documento?
+	Whole page	Página Inteira
+	Wildcards (regex)	Caracteres curinga (regex)
+	Word Count	Contagem de Palavras
+	Word Left	Palavra à Esquerda
+	Word Right	Palavra à Direita
+	Word document (*.docx)	Documento do Word (*.docx)
+	WordArt	WordArt
+	Wrap Text	Quebra Automática de Texto
+	Wrap Text Sides	Lados da quebra automática de texto
+	Wrap\nText	Quebra Automática\nde Texto
+	Write & Insert Fields	Escrever e Inserir Campos
+	Yesterday	Ontem
+	Yields	Resulta em
+	n×n Identity Matrix	Matriz identidade n×n
+	n×n Matrix	Matriz n×n
+	text boxes can't go inside a text box	não é possível pôr uma caixa de texto dentro de outra
+	x bar	x barra
+	{language} (dictionary unreadable)	{language} (dicionário ilegível)
+	{language}: {file} (unreadable: {reason})	{language}: {file} (ilegível: {reason})
+	{name} options	Opções de {name}
+	{name} was changed on another device	{name} foi alterado em outro dispositivo
+	{name} was moved or deleted elsewhere	{name} foi movido ou excluído em outro local
+	{paper}   {width} × {height}	{paper}   {width} × {height}
+	✓ None	✓ Nenhuma
+	➕ New comment	➕ Novo comentário
+	📂  Browse…	📂  Procurar…
+preview	Title	Título
+template	Letter	Carta

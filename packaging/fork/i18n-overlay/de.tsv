@@ -1,0 +1,36 @@
+# de: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	Accent color:	Akzentfarbe:
+	AutoSave couldn't write the file: {error}. It will try again shortly.	AutoSpeichern konnte die Datei nicht schreiben: {error}. Es wird gleich erneut versucht.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	AutoSpeichern ist angehalten: Diese Datei wurde auf einem anderen Gerät geändert. Klicken Sie, um die zu behaltende Version auszuwählen.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	AutoSpeichern ist angehalten: Diese Datei wurde an einen anderen Ort verschoben oder dort gelöscht. Klicken Sie, um eine Aktion auszuwählen.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	AutoSpeichern speichert jede Änderung in der Datei. WordCraft merkt sich den Schalter für jede Datei.
+	AutoSave stopped so that neither version is lost.	AutoSpeichern wurde angehalten, damit keine Version verloren geht.
+	Choose a preset or pick a custom accent color.	Wählen Sie eine voreingestellte oder eigene Akzentfarbe.
+	Classic blue	Klassisches Blau
+	Cloud Status	Cloudstatus
+	Decide later	Später entscheiden
+	Deep blue	Dunkelblau
+	Keep both	Beide behalten
+	Keep both saves this version as a copy beside the other.	Beide behalten und diese Version als Kopie neben der anderen speichern.
+	Keep this version	Diese Version behalten
+	No versions yet.	Noch keine Versionen.
+	Open the other version	Andere Version öffnen
+	Open version	Version öffnen
+	Other location…	Anderer Speicherort…
+	Previous version	Vorherige Version
+	Resolve Save Conflict	Speicherkonflikt lösen
+	Save a copy	Kopie speichern
+	Save it here again	Hier erneut speichern
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Speichern Sie das Dokument, um AutoSpeichern zu aktivieren (WordCraft konnte diese Datei auf dem Datenträger nicht prüfen)
+	Save to Cloud	In der Cloud speichern
+	Show Discord button in the title bar	Die Discord-Schaltfläche in der Titelleiste anzeigen
+	Show account picture in the title bar	Das Kontobild in der Titelleiste anzeigen
+	Show group titles	Gruppentitel anzeigen
+	Standard blue	Standardblau
+	Turn on AutoSave by default	AutoSpeichern standardmäßig aktivieren
+	Where should AutoSave keep this document?	Wo soll AutoSpeichern dieses Dokument speichern?
+	Yesterday	Gestern
+	{name} was changed on another device	{name} wurde auf einem anderen Gerät geändert
+	{name} was moved or deleted elsewhere	{name} wurde an einen anderen Ort verschoben oder dort gelöscht

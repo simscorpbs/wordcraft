@@ -1,0 +1,37 @@
+# et: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	Accent color:	Aktsentvärv:
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Automaatsalvestus ei saanud faili kirjutada: {error}. See proovib varsti uuesti.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Automaatne salvestamine on peatatud: seda faili muudeti teises seadmes. Klõpsa, et valida säilitatav versioon.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Automaatne salvestamine on peatatud: see fail teisaldati või kustutati mujal. Klõpsa, et valida toiming.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Automaatsalvestus salvestab iga muudatuse faili. WordCraft jätab lüliti asendi iga faili jaoks meelde.
+	AutoSave stopped so that neither version is lost.	Automaatne salvestamine peatati, et kumbki versioon ei läheks kaotsi.
+	Choose a preset or pick a custom accent color.	Valige valmis või kohandatud aktsentvärv.
+	Classic blue	Klassikaline sinine
+	Cloud Status	Pilve olek
+	Decide later	Otsusta hiljem
+	Deep blue	Tumesinine
+	Keep both	Säilita mõlemad
+	Keep both saves this version as a copy beside the other.	Säilita mõlemad ja salvesta see versioon teise kõrvale koopiana.
+	Keep this version	Säilita see versioon
+	No versions yet.	Versioone veel pole.
+	Open the other version	Ava teine versioon
+	Open version	Ava versioon
+	Other location…	Muu asukoht…
+	Previous version	Eelmine versioon
+	Resolve Save Conflict	Lahenda salvestuskonflikt
+	Restore	Taasta
+	Save a copy	Salvesta koopia
+	Save it here again	Salvesta siia uuesti
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Automaatsalvestuse sisselülitamiseks salvesta dokument (WordCraft ei saanud seda faili kettal kontrollida)
+	Save to Cloud	Salvesta pilve
+	Show Discord button in the title bar	Kuva tiitliribal Discordi nupp
+	Show account picture in the title bar	Kuva tiitliribal konto pilt
+	Show group titles	Kuva rühmade pealkirju
+	Standard blue	Standardne sinine
+	Turn on AutoSave by default	Lülita automaatsalvestus vaikimisi sisse
+	Where should AutoSave keep this document?	Kuhu peaks automaatne salvestamine selle dokumendi salvestama?
+	Yesterday	Eile
+	{name} was changed on another device	{name} muudeti teises seadmes
+	{name} was moved or deleted elsewhere	{name} teisaldati või kustutati mujal

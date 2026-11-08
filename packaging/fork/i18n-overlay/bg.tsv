@@ -1,0 +1,57 @@
+# bg: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	Папка на историята в iCloud Drive, OneDrive или Google Drive е толкова поверителна, колкото този акаунт: всеки с достъп до нея може да отвори предишните ви версии.
+	Accent color:	Цвят на акцента:
+	Also keep the history in the settings folder	Историята да се пази и в папката с настройки
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Автоматичното запазване не можа да запише файла: {error}. Ще опита отново след малко.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Автоматичното записване е поставено на пауза: този файл е променен на друго устройство. Щракнете, за да изберете коя версия да запазите.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Автоматичното записване е поставено на пауза: този файл е преместен или изтрит другаде. Щракнете, за да изберете действие.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Автоматичното запазване записва всяка промяна във файла. WordCraft запомня превключвателя за всеки файл.
+	AutoSave stopped so that neither version is lost.	Автоматичното записване спря, за да не бъде загубена нито една версия.
+	BSD	BSD
+	Choose a preset or pick a custom accent color.	Изберете готов цвят или персонализиран цвят за акцента.
+	Classic blue	Класическо синьо
+	Cloud Status	Състояние на облака
+	Computer	Компютър
+	Copy it there	Копиране там
+	Copying the version history to the new folder…	Историята на версиите се копира в новата папка…
+	Decide later	Реши по-късно
+	Deep blue	Тъмносиньо
+	Delete all version history…	Изтриване на цялата история на версиите…
+	Delete every document's version history, in every history folder? This cannot be undone.	Да се изтрие ли историята на версиите на всички документи във всички папки на историята? Това не може да бъде отменено.
+	Delete this document's history…	Изтриване на историята на този документ…
+	Delete this document's version history, in every history folder? This cannot be undone.	Да се изтрие ли историята на версиите на този документ във всички папки на историята? Това не може да бъде отменено.
+	Device name in the history:	Име на устройството в историята:
+	History already kept:	Вече пазената история:
+	History folder:	Папка на историята:
+	Keep both	Запази и двете
+	Keep both saves this version as a copy beside the other.	Запазете и двете, като запишете тази версия като копие до другата.
+	Keep this version	Запази тази версия
+	Leave it where it is	Оставяне на място
+	Linux	Linux
+	Mac	Mac
+	Move it there	Преместване там
+	No versions yet.	Все още няма версии.
+	Not reachable now; brought up to date when it is back:	В момента е недостъпна; ще бъде обновена, когато отново е достъпна:
+	Not set: the settings folder	Не е зададена: папката с настройки
+	Open the other version	Отвори другата версия
+	Open version	Отваряне на версията
+	Other location…	Друго местоположение…
+	Previous version	Предишна версия
+	Resolve Save Conflict	Разрешаване на конфликт при запис
+	Save a copy	Запиши копие
+	Save it here again	Запазете го отново тук
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Запазете документа, за да включите автоматичното запазване (WordCraft не можа да провери този файл на диска)
+	Save to Cloud	Запази в облака
+	Show Discord button in the title bar	Показване на бутона Discord в заглавната лента
+	Show account picture in the title bar	Показване на снимката на акаунта в заглавната лента
+	Show group titles	Показване на заглавията на групите
+	Standard blue	Стандартно синьо
+	Turn on AutoSave by default	Включване на автоматичното запазване по подразбиране
+	Use the settings folder	Използване на папката с настройки
+	Version history	История на версиите
+	Where should AutoSave keep this document?	Къде да се съхранява автоматично този документ?
+	Yesterday	Вчера
+	{name} was changed on another device	{name} е променен на друго устройство
+	{name} was moved or deleted elsewhere	{name} е преместен или изтрит другаде

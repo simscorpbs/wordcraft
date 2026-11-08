@@ -257,6 +257,10 @@ fn vml_commands(path: &str) -> Vec<(String, Vec<f64>)> {
     };
     while let Some(c) = chars.next() {
         if c.is_ascii_alphabetic() {
+            // Cap the commands too, so a path of bare letters can't build a million entries.
+            if out.len() >= MAX_VML_PARAMS {
+                break;
+            }
             if !has_num {
                 push(&mut out, 0.0);
             }
@@ -372,6 +376,13 @@ mod tests {
         let f = cust_geom(&sppr(ring), 100.0, 100.0).expect("paths");
         let shape: Vec<(bool, bool)> = f.paths.iter().map(|p| (p.closed, p.joined)).collect();
         assert_eq!(shape, vec![(true, false), (true, true), (true, false)]);
+    }
+
+    #[test]
+    fn a_vml_path_of_bare_letters_builds_a_bounded_command_list() {
+        let path = "x".repeat(MAX_VML_PATH);
+        let n = vml_commands(&path).len();
+        assert!(n <= MAX_VML_PARAMS, "{n} commands");
     }
 
     #[test]

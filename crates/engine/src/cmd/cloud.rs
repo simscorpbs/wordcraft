@@ -184,7 +184,7 @@ fn resolve_conflict(s: &mut Session, v: &Value) -> CmdResult {
             if let Some(pw) = &s.password {
                 params["password"] = json!(pw.as_str());
             }
-            super::file::open(s, &params)
+            super::file::reopen(s, &params)
         }
         other => Err(CmdError::Params(format!("`keep` must be both, mine or theirs, not `{other}`"))),
     }

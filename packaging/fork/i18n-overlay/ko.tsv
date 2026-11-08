@@ -1,0 +1,36 @@
+# ko: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	Accent color:	강조 색상:
+	AutoSave couldn't write the file: {error}. It will try again shortly.	자동 저장에서 파일을 쓰지 못했습니다: {error}. 잠시 후 다시 시도합니다.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	자동 저장이 일시 중지되었습니다. 이 파일이 다른 장치에서 변경되었습니다. 유지할 버전을 선택하려면 클릭하세요.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	자동 저장이 일시 중지되었습니다. 이 파일이 다른 곳으로 이동되었거나 삭제되었습니다. 수행할 작업을 선택하려면 클릭하세요.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	자동 저장은 모든 변경 내용을 파일에 저장합니다. WordCraft는 파일마다 스위치 상태를 기억합니다.
+	AutoSave stopped so that neither version is lost.	어느 버전도 잃지 않도록 자동 저장이 중지되었습니다.
+	Choose a preset or pick a custom accent color.	사전 설정 색상 또는 사용자 지정 강조 색상을 선택하세요.
+	Classic blue	클래식 파란색
+	Cloud Status	클라우드 상태
+	Decide later	나중에 결정
+	Deep blue	진한 파란색
+	Keep both	둘 다 유지
+	Keep both saves this version as a copy beside the other.	둘 다 유지하고 이 버전을 다른 버전 옆에 복사본으로 저장합니다.
+	Keep this version	이 버전 유지
+	No versions yet.	아직 버전이 없습니다.
+	Open the other version	다른 버전 열기
+	Open version	버전 열기
+	Other location…	다른 위치…
+	Previous version	이전 버전
+	Resolve Save Conflict	저장 충돌 해결
+	Save a copy	사본 저장
+	Save it here again	여기에 다시 저장
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	자동 저장을 사용하려면 문서를 저장하세요(WordCraft가 디스크에서 이 파일을 확인할 수 없음)
+	Save to Cloud	클라우드에 저장
+	Show Discord button in the title bar	제목 표시줄에 Discord 단추 표시
+	Show account picture in the title bar	제목 표시줄에 계정 사진 표시
+	Show group titles	그룹 제목 표시
+	Standard blue	기본 파란색
+	Turn on AutoSave by default	기본적으로 자동 저장 켜기
+	Where should AutoSave keep this document?	자동 저장에서 이 문서를 어디에 보관할까요?
+	Yesterday	어제
+	{name} was changed on another device	{name}이(가) 다른 장치에서 변경되었습니다
+	{name} was moved or deleted elsewhere	{name}이(가) 다른 곳으로 이동되었거나 삭제되었습니다

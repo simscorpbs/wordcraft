@@ -1,0 +1,37 @@
+# sr: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	Accent color:	Боја наглашавања:
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Аутоматско чување није могло да упише фајл: {error}. Ускоро ће покушати поново.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Аутоматско чување је паузирано: овај фајл је промењен на другом уређају. Кликни да изабереш верзију коју желиш да задржиш.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Аутоматско чување је паузирано: овај фајл је премештен или обрисан другде. Кликни да изабереш шта да урадиш.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Аутоматско чување уписује сваку измену у фајл. WordCraft памти прекидач за сваки фајл.
+	AutoSave stopped so that neither version is lost.	Аутоматско чување је заустављено да се ниједна верзија не би изгубила.
+	Choose a preset or pick a custom accent color.	Изаберите унапред подешену или прилагођену боју наглашавања.
+	Classic blue	Класична плава
+	Cloud Status	Статус облака
+	Decide later	Одлучи касније
+	Deep blue	Тамноплава
+	Keep both	Задржи обе
+	Keep both saves this version as a copy beside the other.	Задржи обе тако што ћеш ову верзију сачувати као копију поред друге.
+	Keep this version	Задржи ову верзију
+	No versions yet.	Још нема верзија.
+	Open the other version	Отвори другу верзију
+	Open version	Отвори верзију
+	Other location…	Друга локација…
+	Previous version	Претходна верзија
+	Resolve Save Conflict	Реши конфликт чувања
+	Restore	Врати
+	Save a copy	Сачувај копију
+	Save it here again	Поново сачувај овде
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Сачувајте документ да бисте укључили аутоматско чување (WordCraft није могао да провери овај фајл на диску)
+	Save to Cloud	Сачувај у облак
+	Show Discord button in the title bar	Прикажи дугме Discord у траци наслова
+	Show account picture in the title bar	Прикажи слику налога у траци наслова
+	Show group titles	Прикажи наслове група
+	Standard blue	Стандардна плава
+	Turn on AutoSave by default	Подразумевано укључи аутоматско чување
+	Where should AutoSave keep this document?	Где аутоматско чување треба да чува овај документ?
+	Yesterday	Јуче
+	{name} was changed on another device	{name} је промењен на другом уређају
+	{name} was moved or deleted elsewhere	{name} је премештен или обрисан другде

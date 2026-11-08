@@ -1,0 +1,36 @@
+# es: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	Accent color:	Color de énfasis:
+	AutoSave couldn't write the file: {error}. It will try again shortly.	El autoguardado no pudo escribir el archivo: {error}. Lo volverá a intentar en breve.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	El autoguardado está en pausa: este archivo cambió en otro dispositivo. Haz clic para elegir qué versión conservar.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	El autoguardado está en pausa: este archivo se movió o eliminó en otro lugar. Haz clic para elegir qué hacer.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	El autoguardado guarda cada cambio en el archivo. WordCraft recuerda el interruptor de cada archivo.
+	AutoSave stopped so that neither version is lost.	El autoguardado se detuvo para que no se pierda ninguna versión.
+	Choose a preset or pick a custom accent color.	Elija un color de énfasis preestablecido o personalizado.
+	Classic blue	Azul clásico
+	Cloud Status	Estado de la nube
+	Decide later	Decidir más tarde
+	Deep blue	Azul oscuro
+	Keep both	Conservar ambas
+	Keep both saves this version as a copy beside the other.	Conservar ambas y guardar esta versión como una copia junto a la otra.
+	Keep this version	Conservar esta versión
+	No versions yet.	Todavía no hay versiones.
+	Open the other version	Abrir la otra versión
+	Open version	Abrir versión
+	Other location…	Otra ubicación…
+	Previous version	Versión anterior
+	Resolve Save Conflict	Resolver conflicto de guardado
+	Save a copy	Guardar una copia
+	Save it here again	Volver a guardarlo aquí
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Guarda el documento para activar el autoguardado (WordCraft no pudo comprobar este archivo en el disco)
+	Save to Cloud	Guardar en la nube
+	Show Discord button in the title bar	Mostrar el botón de Discord en la barra de título
+	Show account picture in the title bar	Mostrar la foto de la cuenta en la barra de título
+	Show group titles	Mostrar títulos de grupo
+	Standard blue	Azul estándar
+	Turn on AutoSave by default	Activar el autoguardado de forma predeterminada
+	Where should AutoSave keep this document?	¿Dónde debe guardar el autoguardado este documento?
+	Yesterday	Ayer
+	{name} was changed on another device	{name} cambió en otro dispositivo
+	{name} was moved or deleted elsewhere	{name} se movió o eliminó en otro lugar

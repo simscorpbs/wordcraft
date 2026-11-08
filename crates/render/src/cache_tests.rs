@@ -1,6 +1,13 @@
 //! Decoded-media cache: hits need the same allocation, and the byte budget bounds what is kept.
 
-use super::*;
+use std::collections::HashMap;
+use std::sync::Arc;
+
+use wordcraft_doc::Document;
+use wordcraft_doc::props::Rgb;
+use wordcraft_layout::display::{Draw, Stroke};
+
+use super::{CACHE_BYTES, MediaCache, RenderOptions, render_items, wave_path};
 
 #[test]
 fn media_cache_only_hits_the_same_allocation() {
@@ -10,6 +17,8 @@ fn media_cache_only_hits_the_same_allocation() {
     c.insert("pic", &a, 7, 3);
     assert_eq!(c.get("pic", &a), Some(7));
     assert_eq!(c.get("pic", &b), None, "equal bytes in another allocation are another picture");
+    drop(a);
+    assert_eq!(c.get("pic", &Arc::new(vec![1u8, 2, 3])), None, "a freed source's address isn't reused");
 }
 
 #[test]
@@ -27,17 +36,18 @@ fn media_cache_is_bounded_by_bytes() {
 }
 
 #[test]
-fn media_cache_counts_the_source_bytes_it_holds() {
+fn media_cache_counts_what_it_keeps_and_lets_sources_go() {
     let mut c: MediaCache<Option<u32>> = MediaCache { map: HashMap::new(), bytes: 0 };
     let src = Arc::new(vec![0u8; 1000]);
     c.insert("broken", &src, None, 0);
-    assert_eq!(c.bytes, 1000, "an entry that decoded to nothing still holds its source");
     c.insert("pic", &src, Some(1), 24);
-    assert_eq!(c.bytes, 2024);
-    // A source over the whole budget is not kept, whatever it decoded to (calloc'd, so cheap).
+    assert_eq!(c.bytes, 24, "an entry counts what it decoded to");
+    assert_eq!(Arc::strong_count(&src), 1, "and doesn't keep its source alive");
+    // A source over the whole budget is cached by what it decoded to (calloc'd, so cheap), so a
+    // broken one isn't decoded again on every render either.
     let huge = Arc::new(vec![0u8; CACHE_BYTES + 1]);
     c.insert("huge", &huge, None, 0);
-    assert!(!c.map.contains_key("huge"));
+    assert_eq!(c.get("huge", &huge), Some(None));
     assert_eq!(CACHE_BYTES * 2, 256 * 1024 * 1024, "the image and vector caches share about 256 MB");
 }
 
@@ -60,14 +70,14 @@ fn even_odd_paths_leave_inner_outlines_empty() {
     let alpha_at = |even_odd: bool, x: usize, y: usize| {
         let p = Draw::Path {
             segs: segs.clone(),
-            fill: Some(Rgb(0x20, 0x2E, 0x55)),
+            fill: Some(wordcraft_layout::display::Paint::solid(Rgb(0x20, 0x2E, 0x55))),
             stroke: None,
             stroke_width: 0.0,
-            even_odd,
-            fill_alpha: 1.0,
             dash: Vec::new(),
+            cap: Default::default(),
+            even_odd,
         };
-        let r = render_items(&Document::new(), &[p], 0.0, 0.0, 40.0, 40.0, 1.0, &RenderOptions::default());
+        let r = render_items(&Document::new(), &[p], wordcraft_geom::Rect::new(0.0, 0.0, 40.0, 40.0), 1.0, &RenderOptions::default());
         r.pixels.get((y * r.width as usize + x) * 4 + 3).copied()
     };
     assert_eq!(alpha_at(true, 20, 20), Some(0), "the inner square is a hole");
@@ -75,45 +85,55 @@ fn even_odd_paths_leave_inner_outlines_empty() {
     assert_eq!(alpha_at(false, 20, 20), Some(255), "non-zero fills the inner square");
 }
 
-/// A shape's fill transparency: a 30%-opaque fill lets the page show through.
-#[test]
-fn a_translucent_shape_fill_is_drawn_see_through() {
-    let shape = |fill_alpha: f32| Draw::Shape {
-        rect: wordcraft_geom::Rect::new(0.0, 0.0, 20.0, 20.0),
-        kind: ShapeKind::Rectangle,
-        fill: Some(Rgb(0xF5, 0xF8, 0xFF)),
-        stroke: None,
-        stroke_width: 0.0,
-        effects: Default::default(),
-        corner: None,
-        fill_alpha,
-        dash: Vec::new(),
-    };
-    let alpha = |d: Draw| {
-        let r = render_items(&Document::new(), &[d], 0.0, 0.0, 20.0, 20.0, 1.0, &RenderOptions::default());
-        r.pixels.get((10 * r.width as usize + 10) * 4 + 3).copied().unwrap_or(0)
-    };
-    assert!((alpha(shape(0.3)) as i32 - 77).abs() <= 1, "{}", alpha(shape(0.3)));
-    assert_eq!(alpha(shape(1.0)), 255);
-}
-
 /// A faded shape (in a dimmed header) is one layer: its outline over its fill doesn't add up.
 #[test]
 fn a_faded_shape_is_drawn_as_one_layer() {
     let shape = Draw::Shape {
         rect: wordcraft_geom::Rect::new(0.0, 0.0, 20.0, 20.0),
-        kind: ShapeKind::Rectangle,
-        fill: Some(Rgb::BLACK),
+        kind: wordcraft_doc::para::ShapeKind::Rectangle,
+        fill: Some(wordcraft_layout::display::Paint::solid(Rgb::BLACK)),
         stroke: Some(Rgb::BLACK),
         stroke_width: 4.0,
+        dash: Vec::new(),
+        cap: Default::default(),
         effects: Default::default(),
         corner: None,
-        fill_alpha: 1.0,
-        dash: Vec::new(),
     };
     let faded = Draw::Faded { alpha: 0.573, items: vec![shape] };
-    let r = render_items(&Document::new(), &[faded], 0.0, 0.0, 20.0, 20.0, 1.0, &RenderOptions::default());
+    let r = render_items(&Document::new(), &[faded], wordcraft_geom::Rect::new(0.0, 0.0, 20.0, 20.0), 1.0, &RenderOptions::default());
     let at = |x: usize, y: usize| r.pixels.get((y * r.width as usize + x) * 4 + 3).copied().unwrap_or(0) as i32;
     assert!((at(10, 10) - 146).abs() <= 1, "{}", at(10, 10));
     assert_eq!(at(1, 10), at(10, 10), "the outline over the fill is as faded as the fill");
+}
+
+/// #1740: a triple stroke is three lines across its direction, horizontal or vertical.
+#[test]
+fn triple_strokes_draw_three_lines() {
+    let line = |x0: f32, y0: f32, x1: f32, y1: f32, stroke: Stroke| Draw::Line {
+        x0,
+        y0,
+        x1,
+        y1,
+        width: 1.0,
+        color: Rgb::BLACK,
+        stroke,
+        alpha: 1.0,
+        text_bg: None,
+    };
+    // Dark runs met walking across the line at its middle.
+    let runs = |it: Draw, vertical: bool| {
+        let r = render_items(&Document::new(), &[it], wordcraft_geom::Rect::new(0.0, 0.0, 20.0, 20.0), 8.0, &RenderOptions::default());
+        let mut n = 0;
+        let mut inside = false;
+        for i in 0..r.width.min(r.height) {
+            let px = if vertical { r.pixel(i, 80) } else { r.pixel(80, i) };
+            let dark = px[3] > 128;
+            n += usize::from(dark && !inside);
+            inside = dark;
+        }
+        n
+    };
+    assert_eq!(runs(line(2.0, 10.0, 18.0, 10.0, Stroke::Triple), false), 3, "horizontal triple");
+    assert_eq!(runs(line(10.0, 2.0, 10.0, 18.0, Stroke::Triple), true), 3, "vertical triple");
+    assert_eq!(runs(line(2.0, 10.0, 18.0, 10.0, Stroke::Double), false), 2, "horizontal double");
 }

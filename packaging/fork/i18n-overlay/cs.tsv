@@ -1,0 +1,57 @@
+# cs: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	Složka historie na iCloud Drive, OneDrive nebo Google Drive je soukromá stejně jako daný účet: kdokoli, kdo k ní má přístup, může otevřít vaše dřívější verze.
+	Accent color:	Barva zvýraznění:
+	Also keep the history in the settings folder	Uchovávat historii i ve složce nastavení
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Automatické ukládání nemohlo zapsat soubor: {error}. Za chvíli to zkusí znovu.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Automatické ukládání je pozastaveno: tento soubor byl změněn na jiném zařízení. Kliknutím vyberte verzi, kterou chcete ponechat.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Automatické ukládání je pozastaveno: tento soubor byl jinde přesunut nebo odstraněn. Kliknutím vyberte akci.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Automatické ukládání zapisuje každou změnu do souboru. WordCraft si přepínač pamatuje pro každý soubor.
+	AutoSave stopped so that neither version is lost.	Automatické ukládání se zastavilo, aby se neztratila žádná verze.
+	BSD	BSD
+	Choose a preset or pick a custom accent color.	Vyberte přednastavenou nebo vlastní barvu zvýraznění.
+	Classic blue	Klasická modrá
+	Cloud Status	Stav cloudu
+	Computer	Počítač
+	Copy it there	Zkopírovat ji tam
+	Copying the version history to the new folder…	Historie verzí se kopíruje do nové složky…
+	Decide later	Rozhodnout později
+	Deep blue	Tmavě modrá
+	Delete all version history…	Odstranit celou historii verzí…
+	Delete every document's version history, in every history folder? This cannot be undone.	Odstranit historii verzí všech dokumentů ve všech složkách historie? Tuto akci nelze vrátit zpět.
+	Delete this document's history…	Odstranit historii tohoto dokumentu…
+	Delete this document's version history, in every history folder? This cannot be undone.	Odstranit historii verzí tohoto dokumentu ve všech složkách historie? Tuto akci nelze vrátit zpět.
+	Device name in the history:	Název zařízení v historii:
+	History already kept:	Již uložená historie:
+	History folder:	Složka historie:
+	Keep both	Ponechat obě
+	Keep both saves this version as a copy beside the other.	Ponechte obě verze a uložte tuto jako kopii vedle druhé.
+	Keep this version	Ponechat tuto verzi
+	Leave it where it is	Nechat ji na místě
+	Linux	Linux
+	Mac	Mac
+	Move it there	Přesunout ji tam
+	No versions yet.	Zatím nejsou k dispozici žádné verze.
+	Not reachable now; brought up to date when it is back:	Teď není dostupná; aktualizuje se, až bude zase dostupná:
+	Not set: the settings folder	Nenastaveno: složka nastavení
+	Open the other version	Otevřít druhou verzi
+	Open version	Otevřít verzi
+	Other location…	Jiné umístění…
+	Previous version	Předchozí verze
+	Resolve Save Conflict	Vyřešit konflikt při ukládání
+	Save a copy	Uložit kopii
+	Save it here again	Uložit znovu sem
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Pro zapnutí automatického ukládání dokument uložte (WordCraft nemohl tento soubor na disku ověřit)
+	Save to Cloud	Uložit do cloudu
+	Show Discord button in the title bar	Zobrazit tlačítko Discord v záhlaví okna
+	Show account picture in the title bar	Zobrazit obrázek účtu v záhlaví okna
+	Show group titles	Zobrazovat názvy skupin
+	Standard blue	Standardní modrá
+	Turn on AutoSave by default	Ve výchozím nastavení zapnout automatické ukládání
+	Use the settings folder	Použít složku nastavení
+	Version history	Historie verzí
+	Where should AutoSave keep this document?	Kam má automatické ukládání tento dokument ukládat?
+	Yesterday	Včera
+	{name} was changed on another device	{name} byl změněn na jiném zařízení
+	{name} was moved or deleted elsewhere	{name} byl jinde přesunut nebo odstraněn

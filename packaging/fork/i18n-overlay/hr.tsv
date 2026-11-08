@@ -1,0 +1,59 @@
+# hr: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	Mapa povijesti u servisu iCloud Drive, OneDrive ili Google Drive privatna je koliko i taj račun: svatko tko mu ima pristup može otvoriti vaše ranije verzije.
+	Accent color:	Boja naglašavanja:
+	Also keep the history in the settings folder	Povijest čuvaj i u mapi postavki
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Automatsko spremanje nije moglo zapisati datoteku: {error}. Uskoro će pokušati ponovno.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Automatsko spremanje pauzirano je: ova je datoteka promijenjena na drugom uređaju. Kliknite za odabir verzije koju želite zadržati.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Automatsko spremanje pauzirano je: ova je datoteka premještena ili izbrisana drugdje. Kliknite za odabir radnje.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Automatsko spremanje sprema svaku promjenu u datoteku. WordCraft pamti prekidač za svaku datoteku.
+	AutoSave stopped so that neither version is lost.	Automatsko spremanje zaustavljeno je kako se nijedna verzija ne bi izgubila.
+	BSD	BSD
+	Choose a preset or pick a custom accent color.	Odaberite unaprijed zadanu ili prilagođenu boju naglašavanja.
+	Classic blue	Klasična plava
+	Cloud Status	Status oblaka
+	Computer	Računalo
+	Copy it there	Kopiraj je tamo
+	Copying the version history to the new folder…	Povijest verzija kopira se u novu mapu…
+	Decide later	Odluči poslije
+	Deep blue	Tamnoplava
+	Delete all version history…	Izbriši svu povijest verzija…
+	Delete every document's version history, in every history folder? This cannot be undone.	Izbrisati povijest verzija svih dokumenata u svim mapama povijesti? To se ne može poništiti.
+	Delete this document's history…	Izbriši povijest ovog dokumenta…
+	Delete this document's version history, in every history folder? This cannot be undone.	Izbrisati povijest verzija ovog dokumenta u svim mapama povijesti? To se ne može poništiti.
+	Device name in the history:	Naziv uređaja u povijesti:
+	History already kept:	Već spremljena povijest:
+	History folder:	Mapa povijesti:
+	Keep both	Zadrži obje
+	Keep both saves this version as a copy beside the other.	Zadržite obje i spremite ovu verziju kao kopiju pokraj druge.
+	Keep this version	Zadrži ovu verziju
+	Leave it where it is	Ostavi je gdje jest
+	Linux	Linux
+	Mac	Mac
+	Move it there	Premjesti je tamo
+	No versions yet.	Još nema verzija.
+	Not reachable now; brought up to date when it is back:	Trenutačno nedostupna; bit će ažurirana kad ponovno bude dostupna:
+	Not set: the settings folder	Nije postavljeno: mapa postavki
+	Open the other version	Otvori drugu verziju
+	Open version	Otvori verziju
+	Other location…	Drugo mjesto…
+	Previous version	Prethodna verzija
+	Resolve Save Conflict	Riješi sukob spremanja
+	Restore	Vrati
+	Save a copy	Spremi kopiju
+	Save it here again	Ponovno spremi ovdje
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Spremite dokument kako biste uključili automatsko spremanje (WordCraft nije mogao provjeriti ovu datoteku na disku)
+	Save to Cloud	Spremi u oblak
+	Show Discord button in the title bar	Prikaži gumb Discord u naslovnoj traci
+	Show account picture in the title bar	Prikaži sliku računa u naslovnoj traci
+	Show group titles	Prikaži naslove grupa
+	Standard blue	Standardna plava
+	Turn on AutoSave by default	Zadano uključi automatsko spremanje
+	Use the settings folder	Koristi mapu postavki
+	Version history	Povijest verzija
+	Where should AutoSave keep this document?	Gdje automatsko spremanje treba čuvati ovaj dokument?
+	Windows	Windows
+	Yesterday	Jučer
+	{name} was changed on another device	{name} promijenjen je na drugom uređaju
+	{name} was moved or deleted elsewhere	{name} premješten je ili izbrisan drugdje

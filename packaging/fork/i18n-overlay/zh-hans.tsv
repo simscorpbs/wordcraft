@@ -1,0 +1,37 @@
+# zh-hans: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	Accent color:	强调色：
+	AutoSave couldn't write the file: {error}. It will try again shortly.	自动保存无法写入文件：{error}。稍后将重试。
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	自动保存已暂停：此文件已在其他设备上更改。点击以选择要保留的版本。
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	自动保存已暂停：此文件已在其他位置移动或删除。点击以选择操作。
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	自动保存会把每次更改写入文件。WordCraft 会为每个文件记住开关状态。
+	AutoSave stopped so that neither version is lost.	自动保存已停止，以免丢失任何版本。
+	Choose a preset or pick a custom accent color.	选择预设或自定义强调色。
+	Classic blue	经典蓝
+	Cloud Status	云状态
+	Decide later	稍后决定
+	Deep blue	深蓝
+	Keep both	保留两个版本
+	Keep both saves this version as a copy beside the other.	保留两个版本，将此版本作为副本保存在另一个版本旁边。
+	Keep this version	保留此版本
+	No versions yet.	暂无版本。
+	Open the other version	打开另一个版本
+	Open version	打开版本
+	Other location…	其他位置…
+	Previous version	以前的版本
+	Resolve Save Conflict	解决保存冲突
+	Restore	还原
+	Save a copy	保存副本
+	Save it here again	再次保存到此处
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	保存文档后即可开启自动保存（WordCraft 无法检查磁盘上的此文件）
+	Save to Cloud	保存到云端
+	Show Discord button in the title bar	在标题栏中显示 Discord 按钮
+	Show account picture in the title bar	在标题栏中显示账户图片
+	Show group titles	显示组标题
+	Standard blue	标准蓝
+	Turn on AutoSave by default	默认开启自动保存
+	Where should AutoSave keep this document?	自动保存应将此文档保留在哪里？
+	Yesterday	昨天
+	{name} was changed on another device	{name} 已在其他设备上更改
+	{name} was moved or deleted elsewhere	{name} 已在其他位置移动或删除

@@ -1,0 +1,57 @@
+# pl: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	Folder historii w usłudze iCloud Drive, OneDrive lub Google Drive jest tak prywatny jak to konto: każdy, kto ma do niego dostęp, może otworzyć Twoje wcześniejsze wersje.
+	Accent color:	Kolor akcentu:
+	Also keep the history in the settings folder	Przechowuj historię także w folderze ustawień
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Autozapis nie mógł zapisać pliku: {error}. Wkrótce spróbuje ponownie.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Automatyczny zapis jest wstrzymany: ten plik zmieniono na innym urządzeniu. Kliknij, aby wybrać wersję do zachowania.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Automatyczny zapis jest wstrzymany: ten plik przeniesiono lub usunięto w innym miejscu. Kliknij, aby wybrać działanie.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Autozapis zapisuje każdą zmianę w pliku. WordCraft zapamiętuje przełącznik dla każdego pliku.
+	AutoSave stopped so that neither version is lost.	Automatyczny zapis został zatrzymany, aby nie utracić żadnej wersji.
+	BSD	BSD
+	Choose a preset or pick a custom accent color.	Wybierz gotowy lub niestandardowy kolor akcentu.
+	Classic blue	Klasyczny niebieski
+	Cloud Status	Stan chmury
+	Computer	Komputer
+	Copy it there	Skopiuj ją tam
+	Copying the version history to the new folder…	Kopiowanie historii wersji do nowego folderu…
+	Decide later	Zdecyduj później
+	Deep blue	Ciemnoniebieski
+	Delete all version history…	Usuń całą historię wersji…
+	Delete every document's version history, in every history folder? This cannot be undone.	Usunąć historię wersji wszystkich dokumentów we wszystkich folderach historii? Tej operacji nie można cofnąć.
+	Delete this document's history…	Usuń historię tego dokumentu…
+	Delete this document's version history, in every history folder? This cannot be undone.	Usunąć historię wersji tego dokumentu we wszystkich folderach historii? Tej operacji nie można cofnąć.
+	Device name in the history:	Nazwa urządzenia w historii:
+	History already kept:	Już zapisana historia:
+	History folder:	Folder historii:
+	Keep both	Zachowaj obie
+	Keep both saves this version as a copy beside the other.	Zachowaj obie, zapisując tę wersję jako kopię obok drugiej.
+	Keep this version	Zachowaj tę wersję
+	Leave it where it is	Pozostaw na miejscu
+	Linux	Linux
+	Mac	Mac
+	Move it there	Przenieś ją tam
+	No versions yet.	Nie ma jeszcze wersji.
+	Not reachable now; brought up to date when it is back:	Obecnie niedostępny; zostanie zaktualizowany, gdy znów będzie dostępny:
+	Not set: the settings folder	Nie ustawiono: folder ustawień
+	Open the other version	Otwórz drugą wersję
+	Open version	Otwórz wersję
+	Other location…	Inna lokalizacja…
+	Previous version	Poprzednia wersja
+	Resolve Save Conflict	Rozwiąż konflikt zapisu
+	Save a copy	Zapisz kopię
+	Save it here again	Zapisz ponownie tutaj
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Zapisz dokument, aby włączyć Autozapis (WordCraft nie mógł sprawdzić tego pliku na dysku)
+	Save to Cloud	Zapisz w chmurze
+	Show Discord button in the title bar	Pokaż przycisk Discord na pasku tytułu
+	Show account picture in the title bar	Pokaż zdjęcie konta na pasku tytułu
+	Show group titles	Pokaż tytuły grup
+	Standard blue	Standardowy niebieski
+	Turn on AutoSave by default	Domyślnie włączaj Autozapis
+	Use the settings folder	Użyj folderu ustawień
+	Version history	Historia wersji
+	Where should AutoSave keep this document?	Gdzie automatyczny zapis ma przechowywać ten dokument?
+	Yesterday	Wczoraj
+	{name} was changed on another device	{name} został zmieniony na innym urządzeniu
+	{name} was moved or deleted elsewhere	{name} został przeniesiony lub usunięty w innym miejscu

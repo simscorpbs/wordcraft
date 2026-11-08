@@ -1,0 +1,58 @@
+# hu: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	Az iCloud Drive-ban, a OneDrive-ban vagy a Google Drive-ban lévő előzménymappa ugyanolyan privát, mint az a fiók: aki hozzáfér, megnyithatja a korábbi verzióit.
+	Accent color:	Kiemelőszín:
+	Also keep the history in the settings folder	Az előzmények a beállítások mappájában is maradjanak
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Az automatikus mentés nem tudta írni a fájlt: {error}. Hamarosan újra megpróbálja.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Az automatikus mentés szünetel: ezt a fájlt egy másik eszközön módosították. Kattintson a megtartandó verzió kiválasztásához.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Az automatikus mentés szünetel: ezt a fájlt máshová helyezték vagy törölték. Kattintson a művelet kiválasztásához.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Az automatikus mentés minden módosítást a fájlba ír. A WordCraft minden fájlnál megjegyzi a kapcsoló állását.
+	AutoSave stopped so that neither version is lost.	Az automatikus mentés leállt, hogy egyik verzió se vesszen el.
+	BSD	BSD
+	Choose a preset or pick a custom accent color.	Válasszon előre beállított vagy egyéni kiemelőszínt.
+	Classic blue	Klasszikus kék
+	Cloud Status	Felhőállapot
+	Computer	Számítógép
+	Copy it there	Másolás oda
+	Copying the version history to the new folder…	A verzióelőzmények másolása az új mappába…
+	Decide later	Döntés később
+	Deep blue	Sötétkék
+	Delete all version history…	Az összes verzióelőzmény törlése…
+	Delete every document's version history, in every history folder? This cannot be undone.	Törli minden dokumentum verzióelőzményeit az összes előzménymappában? Ez nem vonható vissza.
+	Delete this document's history…	A dokumentum előzményeinek törlése…
+	Delete this document's version history, in every history folder? This cannot be undone.	Törli a dokumentum verzióelőzményeit az összes előzménymappában? Ez nem vonható vissza.
+	Device name in the history:	Eszköz neve az előzményekben:
+	History already kept:	A már megőrzött előzmények:
+	History folder:	Előzmények mappája:
+	Keep both	Mindkettő megtartása
+	Keep both saves this version as a copy beside the other.	Tartsa meg mindkettőt, ezt a verziót másolatként a másik mellé mentve.
+	Keep this version	Ennek a verziónak a megtartása
+	Leave it where it is	Maradjon a helyén
+	Linux	Linux
+	Mac	Mac
+	Move it there	Áthelyezés oda
+	No versions yet.	Még nincsenek verziók.
+	Not reachable now; brought up to date when it is back:	Most nem érhető el; frissül, amint újra elérhető:
+	Not set: the settings folder	Nincs megadva: a beállítások mappája
+	Open the other version	A másik verzió megnyitása
+	Open version	Verzió megnyitása
+	Other location…	Másik hely…
+	Previous version	Előző verzió
+	Resolve Save Conflict	Mentési ütközés feloldása
+	Restore	Visszaállítás
+	Save a copy	Másolat mentése
+	Save it here again	Mentse újra ide
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Az automatikus mentéshez mentsd a dokumentumot (a WordCraft nem tudta ellenőrizni ezt a fájlt a lemezen)
+	Save to Cloud	Mentés a felhőbe
+	Show Discord button in the title bar	A Discord-gomb megjelenítése a címsávban
+	Show account picture in the title bar	A fiókkép megjelenítése a címsávban
+	Show group titles	Csoportcímek megjelenítése
+	Standard blue	Normál kék
+	Turn on AutoSave by default	Automatikus mentés bekapcsolása alapértelmezés szerint
+	Use the settings folder	A beállítások mappájának használata
+	Version history	Verzióelőzmények
+	Where should AutoSave keep this document?	Hol tartsa az automatikus mentés ezt a dokumentumot?
+	Yesterday	Tegnap
+	{name} was changed on another device	{name} egy másik eszközön módosult
+	{name} was moved or deleted elsewhere	{name} máshová lett áthelyezve vagy törölve

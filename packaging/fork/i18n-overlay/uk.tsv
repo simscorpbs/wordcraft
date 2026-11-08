@@ -1,0 +1,36 @@
+# uk: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	Accent color:	Колір акценту:
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Автозбереженню не вдалося записати файл: {error}. Незабаром буде нова спроба.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Автозбереження призупинено: цей файл змінено на іншому пристрої. Натисніть, щоб вибрати версію для збереження.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Автозбереження призупинено: цей файл переміщено або видалено в іншому місці. Натисніть, щоб вибрати дію.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Автозбереження записує кожну зміну у файл. WordCraft запам’ятовує положення перемикача для кожного файлу.
+	AutoSave stopped so that neither version is lost.	Автозбереження зупинено, щоб не втратити жодну версію.
+	Choose a preset or pick a custom accent color.	Виберіть готовий або власний колір акценту.
+	Classic blue	Класичний синій
+	Cloud Status	Стан хмари
+	Decide later	Вирішити пізніше
+	Deep blue	Темно-синій
+	Keep both	Залишити обидві
+	Keep both saves this version as a copy beside the other.	Залиште обидві, зберігши цю версію як копію поруч з іншою.
+	Keep this version	Залишити цю версію
+	No versions yet.	Версій ще немає.
+	Open the other version	Відкрити іншу версію
+	Open version	Відкрити версію
+	Other location…	Інше розташування…
+	Previous version	Попередня версія
+	Resolve Save Conflict	Вирішити конфлікт збереження
+	Save a copy	Зберегти копію
+	Save it here again	Зберегти тут ще раз
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Збережіть документ, щоб увімкнути автозбереження (WordCraft не вдалося перевірити цей файл на диску)
+	Save to Cloud	Зберегти в хмару
+	Show Discord button in the title bar	Показувати кнопку Discord у заголовку вікна
+	Show account picture in the title bar	Показувати зображення облікового запису в заголовку вікна
+	Show group titles	Показувати заголовки груп
+	Standard blue	Стандартний синій
+	Turn on AutoSave by default	Типово вмикати автозбереження
+	Where should AutoSave keep this document?	Де автозбереження має зберігати цей документ?
+	Yesterday	Учора
+	{name} was changed on another device	{name} змінено на іншому пристрої
+	{name} was moved or deleted elsewhere	{name} переміщено або видалено в іншому місці

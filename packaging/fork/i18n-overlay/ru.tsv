@@ -1,0 +1,57 @@
+# ru: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	A history folder inside iCloud Drive, OneDrive or Google Drive is as private as that account: anyone with access to it can open your earlier versions.	Папка журнала в iCloud Drive, OneDrive или Google Drive защищена так же, как эта учётная запись: любой, у кого есть к ней доступ, может открыть ваши прежние версии.
+	Accent color:	Цвет акцента:
+	Also keep the history in the settings folder	Также хранить журнал в папке настроек
+	AutoSave couldn't write the file: {error}. It will try again shortly.	Автосохранению не удалось записать файл: {error}. Скоро будет новая попытка.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	Автосохранение приостановлено: этот файл изменён на другом устройстве. Нажмите, чтобы выбрать версию для сохранения.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	Автосохранение приостановлено: этот файл перемещён или удалён в другом месте. Нажмите, чтобы выбрать действие.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	Автосохранение записывает каждое изменение в файл. WordCraft запоминает положение переключателя для каждого файла.
+	AutoSave stopped so that neither version is lost.	Автосохранение остановлено, чтобы не потерять ни одну версию.
+	BSD	BSD
+	Choose a preset or pick a custom accent color.	Выберите готовый или пользовательский цвет акцента.
+	Classic blue	Классический синий
+	Cloud Status	Состояние облака
+	Computer	Компьютер
+	Copy it there	Скопировать туда
+	Copying the version history to the new folder…	Журнал версий копируется в новую папку…
+	Decide later	Решить позже
+	Deep blue	Тёмно-синий
+	Delete all version history…	Удалить весь журнал версий…
+	Delete every document's version history, in every history folder? This cannot be undone.	Удалить журнал версий всех документов во всех папках журнала? Это действие нельзя отменить.
+	Delete this document's history…	Удалить журнал этого документа…
+	Delete this document's version history, in every history folder? This cannot be undone.	Удалить журнал версий этого документа во всех папках журнала? Это действие нельзя отменить.
+	Device name in the history:	Имя устройства в журнале:
+	History already kept:	Уже сохранённый журнал:
+	History folder:	Папка журнала:
+	Keep both	Сохранить обе
+	Keep both saves this version as a copy beside the other.	Сохраните обе версии, записав эту как копию рядом с другой.
+	Keep this version	Сохранить эту версию
+	Leave it where it is	Оставить на месте
+	Linux	Linux
+	Mac	Mac
+	Move it there	Переместить туда
+	No versions yet.	Версий пока нет.
+	Not reachable now; brought up to date when it is back:	Сейчас недоступна; будет обновлена, когда снова станет доступна:
+	Not set: the settings folder	Не задана: папка настроек
+	Open the other version	Открыть другую версию
+	Open version	Открыть версию
+	Other location…	Другое расположение…
+	Previous version	Предыдущая версия
+	Resolve Save Conflict	Разрешить конфликт сохранения
+	Save a copy	Сохранить копию
+	Save it here again	Сохранить здесь ещё раз
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Сохраните документ, чтобы включить автосохранение (WordCraft не удалось проверить этот файл на диске)
+	Save to Cloud	Сохранить в облако
+	Show Discord button in the title bar	Показывать кнопку Discord в заголовке окна
+	Show account picture in the title bar	Показывать фотографию учётной записи в заголовке окна
+	Show group titles	Показывать заголовки групп
+	Standard blue	Стандартный синий
+	Turn on AutoSave by default	Включать автосохранение по умолчанию
+	Use the settings folder	Использовать папку настроек
+	Version history	Журнал версий
+	Where should AutoSave keep this document?	Где автосохранение должно хранить этот документ?
+	Yesterday	Вчера
+	{name} was changed on another device	{name} был изменён на другом устройстве
+	{name} was moved or deleted elsewhere	{name} был перемещён или удалён в другом месте

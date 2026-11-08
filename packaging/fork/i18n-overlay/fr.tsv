@@ -1,0 +1,36 @@
+# fr: this fork's interface rows over craft-i18n (see ../prepare-craft-i18n.py).
+# Columns: context <TAB> English source <TAB> translation
+
+	Accent color:	Couleur d’accentuation :
+	AutoSave couldn't write the file: {error}. It will try again shortly.	L’enregistrement automatique n’a pas pu écrire le fichier : {error}. Il réessaiera dans un instant.
+	AutoSave is paused: this file was changed on another device. Click to choose which version to keep.	L’enregistrement automatique est en pause : ce fichier a été modifié sur un autre appareil. Cliquez pour choisir la version à conserver.
+	AutoSave is paused: this file was moved or deleted elsewhere. Click to choose what to do.	L’enregistrement automatique est en pause : ce fichier a été déplacé ou supprimé ailleurs. Cliquez pour choisir quoi faire.
+	AutoSave saves every change to the file. WordCraft remembers the switch for each file.	L’enregistrement automatique enregistre chaque modification dans le fichier. WordCraft mémorise l’interrupteur pour chaque fichier.
+	AutoSave stopped so that neither version is lost.	L’enregistrement automatique est arrêté afin qu’aucune version ne soit perdue.
+	Choose a preset or pick a custom accent color.	Choisissez une couleur d’accentuation prédéfinie ou personnalisée.
+	Classic blue	Bleu classique
+	Cloud Status	État du cloud
+	Decide later	Décider plus tard
+	Deep blue	Bleu foncé
+	Keep both	Conserver les deux
+	Keep both saves this version as a copy beside the other.	Conserver les deux et enregistrer cette version comme copie à côté de l’autre.
+	Keep this version	Conserver cette version
+	No versions yet.	Aucune version pour l’instant.
+	Open the other version	Ouvrir l’autre version
+	Open version	Ouvrir la version
+	Other location…	Autre emplacement…
+	Previous version	Version précédente
+	Resolve Save Conflict	Résoudre le conflit d’enregistrement
+	Save a copy	Enregistrer une copie
+	Save it here again	L’enregistrer de nouveau ici
+	Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)	Enregistrez le document pour activer l’enregistrement automatique (WordCraft n’a pas pu vérifier ce fichier sur le disque)
+	Save to Cloud	Enregistrer dans le cloud
+	Show Discord button in the title bar	Afficher le bouton Discord dans la barre de titre
+	Show account picture in the title bar	Afficher la photo du compte dans la barre de titre
+	Show group titles	Afficher les titres des groupes
+	Standard blue	Bleu standard
+	Turn on AutoSave by default	Activer l’enregistrement automatique par défaut
+	Where should AutoSave keep this document?	Où l’enregistrement automatique doit-il conserver ce document ?
+	Yesterday	Hier
+	{name} was changed on another device	{name} a été modifié sur un autre appareil
+	{name} was moved or deleted elsewhere	{name} a été déplacé ou supprimé ailleurs
