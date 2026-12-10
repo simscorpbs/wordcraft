@@ -22785,16 +22785,20 @@ fn page_borders_measure_from_the_page_edge_or_the_text() {
     let mut d = Document::from_text("one");
     let border = wordcraft_doc::props::Border { space: 10.0, ..wordcraft_doc::props::Border::single(1.0) };
     d.last_section.page_borders = Some(wordcraft_doc::props::Borders::box_(border));
+    // The top-left corner: the left rule's x and the top rule's y. The rules overshoot by half
+    // their width so that they meet in a closed corner, so a rule's own end is not the corner.
     let top_rule = |d: &Document| {
         let l = lay(d);
-        l.pages[0]
-            .items
-            .iter()
-            .find_map(|i| match i {
-                Placed::Rule { x0, y0, y1, .. } if (y0 - y1).abs() < 0.01 => Some((*x0, *y0)),
-                _ => None,
-            })
-            .unwrap()
+        let items = &l.pages[0].items;
+        let y = items.iter().find_map(|i| match i {
+            Placed::Rule { y0, y1, .. } if (y0 - y1).abs() < 0.01 => Some(*y0),
+            _ => None,
+        });
+        let x = items.iter().find_map(|i| match i {
+            Placed::Rule { x0, x1, .. } if (x0 - x1).abs() < 0.01 => Some(*x0),
+            _ => None,
+        });
+        (x.unwrap(), y.unwrap())
     };
     assert_eq!(top_rule(&d), (10.0, 10.0));
     d.last_section.page_borders_from_text = true;

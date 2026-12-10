@@ -11072,8 +11072,8 @@ fn a_conditional_pdf_save_with_metric_notices_updates_the_written_stamp() {
 
     std::fs::write(&path, b"another program's contents").unwrap();
     run(&mut a, "text.insert", json!({"text": "Another edit"}));
-    let error = a.run("file.save", &params).unwrap_err().to_string();
-    assert!(error.contains("another program"), "{error}");
+    let r = a.run("file.save", &params).unwrap();
+    assert_eq!((r["saved"].clone(), r["conflict"].clone()), (json!(false), json!("changed")), "{r}");
     assert_eq!(std::fs::read(&path).unwrap(), b"another program's contents");
     assert_eq!(a.disk_stamp, saved_stamp);
     assert!(a.dirty);
@@ -17286,7 +17286,7 @@ fn replace_all_replaces_in_every_story() {
         (t, ids)
     };
     let (mut t, ids) = build();
-    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane"}));
+    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane", "matchCase": true}));
     assert_eq!(r["replaced"], 7, "{r}");
     assert_eq!(story_text(&t, StoryRef::Body).replace(wordcraft_doc::para::OBJ, ""), "Body: Jane and Jane.");
     let texts: Vec<String> = ids.iter().map(|id| story_text(&t, StoryRef::Part(*id)).replace(wordcraft_doc::para::OBJ, "")).collect();
@@ -17299,13 +17299,13 @@ fn replace_all_replaces_in_every_story() {
     // From the caret in a footnote the body is replaced too.
     let (mut t, ids) = build();
     t.sel = crate::session::Selection::caret(wordcraft_doc::Pos::new(StoryRef::Part(ids[2]), wordcraft_doc::Path::top(0), 0));
-    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane"}));
+    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane", "matchCase": true}));
     assert_eq!(r["replaced"], 7, "{r}");
     assert_eq!(story_text(&t, StoryRef::Body).replace(wordcraft_doc::para::OBJ, ""), "Body: Jane and Jane.");
     // Under Track Changes the replacements are revisions in every story, and nothing breaks.
     let (mut t, ids) = build();
     run(&mut t, "review.trackChanges", json!({"enabled": true}));
-    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane"}));
+    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane", "matchCase": true}));
     assert_eq!(r["replaced"], 7, "{r}");
     assert!(story_text(&t, StoryRef::Part(ids[0])).contains("Jane"));
 }
@@ -17323,7 +17323,7 @@ fn replace_all_with_track_changes_keeps_caret_when_original_story_has_no_match()
     assert_eq!(before.focus.story, StoryRef::Body);
 
     run(&mut t, "review.trackChanges", json!({"enabled": true}));
-    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane"}));
+    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane", "matchCase": true}));
     assert_eq!(r["replaced"], 1, "{r}");
     assert_eq!(t.sel, before);
     assert!(!t.in_header_footer());
@@ -17344,7 +17344,7 @@ fn replace_all_with_track_changes_keeps_caret_in_original_story_when_both_match(
     t.sel = crate::session::Selection::caret(Pos::new(header_story, wordcraft_doc::Path::top(0), 0));
 
     run(&mut t, "review.trackChanges", json!({"enabled": true}));
-    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane"}));
+    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane", "matchCase": true}));
     assert_eq!(r["replaced"], 2, "{r}");
     assert_eq!(t.sel.focus.story, header_story, "caret must stay in the header story");
     assert!(t.in_header_footer());
@@ -17367,7 +17367,7 @@ fn replace_all_skips_removed_header_and_deleted_footnote_stories() {
     t.doc.delete_range(&Pos::body(0, 0), &Pos::body(0, 1)).unwrap();
     t.sel = crate::session::Selection::caret(Pos::body(0, 0));
 
-    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane"}));
+    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane", "matchCase": true}));
     assert_eq!(r["replaced"], 0, "{r}");
     assert_eq!(t.status, "All done. We made 0 replacements.");
     for id in [header, footnote] {
@@ -17377,7 +17377,7 @@ fn replace_all_skips_removed_header_and_deleted_footnote_stories() {
 
     // A match in a shown story still replaces, without touching or counting the hidden ones.
     run(&mut t, "document.setText", json!({"text": "Body [NAME]."}));
-    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane"}));
+    let r = run(&mut t, "edit.replaceAll", json!({"text": "[NAME]", "with": "Jane", "matchCase": true}));
     assert_eq!(r["replaced"], 1, "{r}");
     assert_eq!(t.doc.plain_text(StoryRef::Body), "Body Jane.");
     for id in [header, footnote] {
@@ -17993,13 +17993,15 @@ fn an_if_unchanged_save_leaves_a_file_another_program_changed() {
 
     write_theirs();
     s.run("text.insert", &json!({"text": "again "})).unwrap();
-    let err = s.run("file.save", &json!({"ifUnchanged": true})).unwrap_err().to_string();
-    assert!(err.contains("shared.docx") && err.contains("another program"), "{err}");
+    // This fork reports the conflict instead of refusing with an error (see file.resolveConflict).
+    let r = s.run("file.save", &json!({"ifUnchanged": true})).unwrap();
+    assert_eq!((r["saved"].clone(), r["conflict"].clone()), (json!(false), json!("changed")), "{r}");
+    assert!(r["path"].as_str().is_some_and(|p| p.contains("shared.docx")), "{r}");
     assert_eq!(std::fs::read(&path).unwrap(), theirs, "their version stays");
     assert!(s.dirty);
     // Removed by another program: not written back either.
     std::fs::remove_file(&path).unwrap();
-    assert!(s.run("file.save", &json!({"ifUnchanged": true})).is_err());
+    assert_ne!(s.run("file.save", &json!({"ifUnchanged": true})).unwrap()["saved"], true);
     assert!(!path.exists());
 
     // The user's own Save writes it, and AutoSave goes on from there.
@@ -18007,34 +18009,39 @@ fn an_if_unchanged_save_leaves_a_file_another_program_changed() {
     s.run("file.save", &json!({})).unwrap();
     assert_ne!(std::fs::read(&path).unwrap(), theirs);
     s.run("text.insert", &json!({"text": "on "})).unwrap();
-    s.run("file.save", &json!({"ifUnchanged": true})).expect("saved here last");
+    assert_eq!(s.run("file.save", &json!({"ifUnchanged": true})).unwrap()["saved"], true, "saved here last");
     // A copy written over the file is the file now: AutoSave goes on from it.
     s.run("file.save", &json!({"path": p, "copy": true})).unwrap();
     s.run("text.insert", &json!({"text": "copied "})).unwrap();
-    s.run("file.save", &json!({"ifUnchanged": true})).expect("the copy is the file now");
+    assert_eq!(s.run("file.save", &json!({"ifUnchanged": true})).unwrap()["saved"], true, "the copy is the file now");
     // Without a record of how the file looked, no conditional write; the user's own save writes.
     s.disk_stamp = None;
+    // This fork also keeps the file's bytes for the cloud check; without them either, nothing
+    // says the file is as it was.
+    s.cloud.stamp = None;
     s.run("text.insert", &json!({"text": "unknown "})).unwrap();
     let before = std::fs::read(&path).unwrap();
     assert!(s.run("file.save", &json!({"ifUnchanged": true})).is_err());
     assert_eq!(std::fs::read(&path).unwrap(), before);
     s.run("file.save", &json!({})).unwrap();
-    s.run("file.save", &json!({"ifUnchanged": true})).expect("saved here again");
+    assert_eq!(s.run("file.save", &json!({"ifUnchanged": true})).unwrap()["saved"], true, "saved here again");
 
     // A document opened from the file: the stamp is the one it was read with.
     let mut o = crate::Session::new(wordcraft_doc::Document::new());
     o.run("file.open", &json!({"path": p})).unwrap();
     write_theirs();
     o.run("text.insert", &json!({"text": "edit "})).unwrap();
-    assert!(o.run("file.save", &json!({"ifUnchanged": true})).is_err());
+    assert_eq!(o.run("file.save", &json!({"ifUnchanged": true})).unwrap()["conflict"], "changed");
     assert_eq!(std::fs::read(&path).unwrap(), theirs);
     // Renamed after another program changed it: still changed (a rename keeps the file as it is).
+    // This fork compares bytes, so the file is opened holding something other than theirs.
+    std::fs::write(&path, crate::io::save_bytes("shared.docx", &wordcraft_doc::Document::from_text("As opened")).unwrap()).unwrap();
     let mut r = crate::Session::new(wordcraft_doc::Document::new());
     r.run("file.open", &json!({"path": p})).unwrap();
     write_theirs();
     r.run("file.rename", &json!({"name": "renamed"})).unwrap();
     r.run("text.insert", &json!({"text": "edit "})).unwrap();
-    assert!(r.run("file.save", &json!({"ifUnchanged": true})).is_err());
+    assert_eq!(r.run("file.save", &json!({"ifUnchanged": true})).unwrap()["conflict"], "changed");
     assert_eq!(std::fs::read(dir.join("renamed.docx")).unwrap(), theirs);
     let _ = std::fs::remove_dir_all(&dir);
 }
@@ -18052,7 +18059,7 @@ fn a_template_saved_over_the_own_file_keeps_autosave_going() {
     s.run("text.insert", &json!({"text": "more "})).unwrap();
     s.run("file.saveTemplate", &json!({"path": p})).unwrap();
     s.run("text.insert", &json!({"text": "again "})).unwrap();
-    s.run("file.save", &json!({"ifUnchanged": true})).expect("the template is the file now");
+    assert_eq!(s.run("file.save", &json!({"ifUnchanged": true})).unwrap()["saved"], true, "the template is the file now");
     let _ = std::fs::remove_dir_all(&dir);
 }
 
@@ -18074,8 +18081,8 @@ fn a_template_saved_to_another_path_leaves_the_autosave_stamp_alone() {
 
     std::fs::write(&own, b"external").unwrap();
     s.run("text.insert", &json!({"text": "again "})).unwrap();
-    let err = s.run("file.save", &json!({"ifUnchanged": true})).unwrap_err().to_string();
-    assert!(err.contains("changed or removed by another program"), "{err}");
+    let r = s.run("file.save", &json!({"ifUnchanged": true})).unwrap();
+    assert_eq!((r["saved"].clone(), r["conflict"].clone()), (json!(false), json!("changed")), "{r}");
     assert_eq!(std::fs::read(&own).unwrap(), b"external");
     let _ = std::fs::remove_dir_all(&dir);
 }

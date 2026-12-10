@@ -554,6 +554,7 @@ pub(crate) fn save(s: &mut Session, v: &Value) -> CmdResult {
         // A copy over the document's own file is the file now: what AutoSave checks against.
         if s.path.as_deref() == Some(path.as_path()) {
             s.disk_stamp = Some(stamp);
+            s.cloud.opened(&path);
         }
         result["copy"] = json!(true);
         return Ok(result);
