@@ -15,12 +15,10 @@
 //! (with `{"network": true}` on a line, downloading is already on) `{"demoPacks": "store"}` uses a real font store, as the desktop app does, in a new temporary
 //! folder rather than the person's, or in `"storeDir"` given on the same line (with
 //! `CRAFT_LANGUAGE_PACK_INDEX` for a local pack index).
-//! `{"versions": "/abs/dir"}` keeps the local version history there, as the desktop app keeps it
-//! in its settings folder, so Version History can be shown with real versions.
-//! `{"openVersion": n}` then opens the history's version `n` (0 = the newest).
 
+use craft::automation::control::{ControlChannel, ControlRequest};
 use wordcraft_engine::Session;
-use wordcraft_ui_egui::{ControlRequest, Services, WordApp};
+use wordcraft_ui_egui::{Services, WordApp};
 
 static READY: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
 
@@ -55,12 +53,7 @@ fn main() {
         }
         None => {}
     }
-    let mut session = Session::new(doc);
-    if let Some(dir) = lines.iter().find_map(|l| l.get("versions").and_then(|v| v.as_str())) {
-        session.enable_versions(dir.into(), std::sync::Arc::new(|| {})).expect("version history");
-    }
-    let mut app = WordApp::new(session, Services::default()).with_control(rx);
-    app.integrated_titlebar = true;
+    let mut app = WordApp::new(Session::new(doc), Services::default()).with_control(ControlChannel::new(rx));
     if lines.first().is_some_and(|l| l.get("startScreen").is_some()) {
         app.start_screen();
     }
@@ -80,6 +73,16 @@ fn main() {
             app,
         );
     harness.input_mut().max_texture_side = Some(8192);
+    // PLAN(app-hub): craft-ui `testing` feature and craft-automation in dev-dependencies
+    // PLAN(shell-w11): assumed `wordcraft_ui_egui::ui_fonts` and `i18n::Lang::EN`
+    if let Err(error) = craft::ui::shell::embed::install(
+        &harness.ctx,
+        craft::ui::testing::install_spec(),
+        &wordcraft_ui_egui::ui_fonts(wordcraft_ui_egui::i18n::Lang::EN),
+    ) {
+        eprintln!("installing the UI runtime failed: {error:?}");
+        std::process::exit(1);
+    }
     READY.store(true, std::sync::atomic::Ordering::Relaxed);
     step_n(&mut harness, 6);
     for l in lines {
@@ -92,12 +95,6 @@ fn main() {
                 }
                 Err(e) => eprintln!("render failed: {e}"),
             }
-        } else if let Some(n) = l.get("openVersion").and_then(|v| v.as_u64()) {
-            let list = harness.state_mut().session.version_infos();
-            let id = list.get(n as usize).map(|v| v.id.clone()).expect("no such version");
-            let r = harness.state_mut().run("file.versions", serde_json::json!({"open": id}));
-            println!("openVersion: {r:?}");
-            step_n(&mut harness, 4);
         } else if let Some(n) = l.get("steps").and_then(|v| v.as_u64()) {
             step_n(&mut harness, n as usize);
         } else if let Some(ms) = l.get("wait").and_then(|v| v.as_u64()) {
@@ -124,12 +121,10 @@ fn main() {
     }
 }
 
-/// Applies the harness's pending raw input and advances one UI frame.
+/// Hands the app's frame input to the runtime and advances one UI frame.
 fn step(harness: &mut egui_kittest::Harness<'_, WordApp>) {
-    let mut raw = std::mem::take(harness.input_mut());
     let ctx = harness.ctx.clone();
-    harness.state_mut().raw_input_hook(&ctx, &mut raw);
-    *harness.input_mut() = raw;
+    craft::ui::shell::embed::before_input(&ctx, |out| harness.state_mut().frame_input(out));
     harness.step();
 }
 

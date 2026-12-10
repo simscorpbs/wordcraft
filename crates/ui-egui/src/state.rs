@@ -6,39 +6,12 @@ pub(crate) enum PromptSave {
     Saved,
     /// Not saved (a format that doesn't keep everything); the command is cancelled.
     NotSaved,
-    /// Web: the browser's save picker finishes later; its ticket ([`async_saves`]).
-    Later(u64),
+    /// Web: the browser's save picker finishes later; its ticket.
+    Later,
 }
 
-/// What [`Services::make_default_app`] did.
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum DefaultApp {
-    /// The system's default-apps settings opened; the user picks WordCraft there (Windows).
-    SettingsOpened,
-    /// WordCraft is now the default app for Word documents (Linux, BSD).
-    MadeDefault,
-}
-
-/// The answer to "Do you want to save changes?" (`ui.saveChanges`).
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum SaveChoice {
-    Save,
-    DontSave,
-    Cancel,
-}
-
-impl SaveChoice {
-    pub fn parse(s: &str) -> Option<SaveChoice> {
-        Some(match s {
-            "save" => SaveChoice::Save,
-            "dontSave" => SaveChoice::DontSave,
-            "cancel" => SaveChoice::Cancel,
-            _ => return None,
-        })
-    }
-}
-
-/// The result of the AutoSave attempt made before a user action replaces or closes a document.
+/// The result of the AutoSave attempt made before a user action replaces or closes a document
+/// (simscorpbs/wordcraft fork: Word's close with AutoSave on).
 pub(crate) enum AutoSaveBeforeDiscard {
     Saved,
     Conflict,
@@ -50,7 +23,7 @@ pub(crate) enum AutoSaveBeforeDiscard {
 pub(crate) struct AutoSaveFailure {
     /// How many writes in a row failed.
     pub(crate) failures: u32,
-    /// When (in [`now_ms`] time) the next write may be tried.
+    /// When (in [`crate::now_ms`] time) the next write may be tried.
     pub(crate) retry_at: f64,
     /// The last error, as `file.cloud` reports it.
     pub(crate) error: String,
@@ -77,11 +50,10 @@ pub enum AutoSaveBlock {
     Unsaved,
     /// A file in a format that can't keep everything (Markdown, plain text, HTML…), by file name.
     Format { name: String },
-    /// A file AutoSave can't check before writing: opened from bytes, recovered, or after an
-    /// AutoSave write failed; saving it lifts the block.
+    /// A file that was opened but not yet saved in this session; the switch shows off and lifts it.
     NotSavedHere,
-    /// Another device or program changed the file (or moved or deleted it, `missing`) since it
-    /// was last read or written here; AutoSave waits for the user to choose what to keep.
+    /// The file was changed (or `missing`: moved or deleted) on another device or by another
+    /// program since it was read or written here; AutoSave waits for the conflict to be resolved.
     Conflict { missing: bool },
 }
 
@@ -97,7 +69,9 @@ impl AutoSaveBlock {
                 tl!("AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave."),
                 &[("name", name)],
             ),
-            AutoSaveBlock::NotSavedHere => tl!("Save the document to turn on AutoSave (WordCraft couldn't check this file on disk)").to_string(),
+            AutoSaveBlock::NotSavedHere => {
+                tl!("Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)").to_string()
+            }
             AutoSaveBlock::Conflict { missing: false } => {
                 tl!("AutoSave is paused: this file was changed on another device. Click to choose which version to keep.").to_string()
             }

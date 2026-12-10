@@ -7,13 +7,12 @@
 //! version in the document's own window instead of a second one, so closing it (or New, Open,
 //! Close and quitting) first brings the document back with its unsaved changes.
 
-use egui::{Align, CornerRadius, Sense, Stroke, Ui};
+use egui::{Align, CornerRadius, RichText, Sense, Stroke, Ui};
 use serde_json::{Value, json};
 use wordcraft_engine::cmd::version_view::READ_ONLY;
 use wordcraft_engine::versions::{VersionInfo, local_timestamp};
 
 use crate::WordApp;
-use crate::theme::{Tokens, medium, regular, semibold};
 
 /// A local date and time as [`local_timestamp`] writes it (`YYYY-MM-DD HH:MM`).
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -153,61 +152,41 @@ fn empty_message(app: &WordApp) -> &'static str {
     }
 }
 
-/// Draw the right hand history pane when File › Info › Version History or the title is clicked.
+/// The Version History pane's body (`panes::Pane::VersionHistory`), opened from File › Info ›
+/// Version History. The pane area gives it its title, Close button and scrolling.
 pub fn show(app: &mut WordApp, ui: &mut Ui) {
-    if !app.ui.versions_pane {
+    let versions = app.session.version_infos();
+    if versions.is_empty() {
+        let legacy = app.session.versions.clone();
+        if legacy.is_empty() {
+            ui.label(RichText::new(tl!(empty_message(app))).weak());
+        } else {
+            for (index, (label, date, _)) in legacy.iter().enumerate().rev() {
+                legacy_row(app, ui, index, label, date);
+            }
+        }
         return;
     }
-    let t = Tokens::get(ui.ctx());
-    egui::Panel::right("versions_history")
-        .default_size(300.0)
-        .resizable(true)
-        .frame(egui::Frame::NONE.fill(t.panel).inner_margin(12).stroke(Stroke::new(1.0, t.border)))
-        .show(ui, |ui| {
-            ui.horizontal(|ui| {
-                ui.label(egui::RichText::new(tl!("Version History")).font(semibold(16.0)).color(t.text));
-                ui.with_layout(egui::Layout::right_to_left(Align::Center), |ui| {
-                    if crate::widgets::icon_button(ui, "close", tl!("Close")).clicked() {
-                        app.ui.versions_pane = false;
-                    }
-                });
-            });
+    let viewing = app.session.previous_version().map(|v| v.id.clone());
+    let today = LocalTime::parse(&local_timestamp(&wordcraft_engine::cmd::now_iso()));
+    let mut day: Option<(i64, u32, u32)> = None;
+    for (n, info) in versions.iter().enumerate() {
+        let local = local_timestamp(&info.saved_at);
+        let time = LocalTime::parse(&local);
+        let this_day = time.map(|t| (t.year, t.month, t.day));
+        if n == 0 || this_day != day {
+            day = this_day;
             ui.add_space(8.0);
-            let versions = app.session.version_infos();
-            if versions.is_empty() {
-                let legacy = app.session.versions.clone();
-                if legacy.is_empty() {
-                    ui.label(egui::RichText::new(tl!(empty_message(app))).font(regular(12.5)).color(t.text_dim));
-                } else {
-                    for (index, (label, date, _)) in legacy.iter().enumerate().rev() {
-                        legacy_row(app, ui, index, label, date, t);
-                    }
-                }
-                return;
-            }
-            let viewing = app.session.previous_version().map(|v| v.id.clone());
-            let today = LocalTime::parse(&local_timestamp(&wordcraft_engine::cmd::now_iso()));
-            egui::ScrollArea::vertical().auto_shrink([false, true]).show(ui, |ui| {
-                let mut day: Option<(i64, u32, u32)> = None;
-                for (n, info) in versions.iter().enumerate() {
-                    let local = local_timestamp(&info.saved_at);
-                    let time = LocalTime::parse(&local);
-                    let this_day = time.map(|t| (t.year, t.month, t.day));
-                    if n == 0 || this_day != day {
-                        day = this_day;
-                        ui.add_space(8.0);
-                        let heading = match (time, today) {
-                            (Some(time), Some(today)) => day_heading(time, today),
-                            _ => local.get(..10).unwrap_or(&local).to_string(),
-                        };
-                        ui.label(egui::RichText::new(heading).font(semibold(12.5)).color(t.text));
-                        ui.add_space(2.0);
-                    }
-                    let shown = time.map(time_of_day).unwrap_or_else(|| local.clone());
-                    version_row(app, ui, info, &shown, viewing.as_deref() == Some(info.id.as_str()), t);
-                }
-            });
-        });
+            let heading = match (time, today) {
+                (Some(time), Some(today)) => day_heading(time, today),
+                _ => local.get(..10).unwrap_or(&local).to_string(),
+            };
+            ui.label(RichText::new(heading).strong());
+            ui.add_space(2.0);
+        }
+        let shown = time.map(time_of_day).unwrap_or_else(|| local.clone());
+        version_row(app, ui, info, &shown, viewing.as_deref() == Some(info.id.as_str()));
+    }
 }
 
 /// The id of a version's row in the pane.
@@ -217,17 +196,17 @@ pub(crate) fn row_id(version: &str) -> egui::Id {
 
 /// One version: its time and author, and Open version. The version being viewed is highlighted
 /// and has no link (it is already open). Right-click offers Open version and Restore.
-fn version_row(app: &mut WordApp, ui: &mut Ui, info: &VersionInfo, time: &str, viewing: bool, t: Tokens) {
-    let fill = if viewing { t.selection } else { egui::Color32::TRANSPARENT };
+fn version_row(app: &mut WordApp, ui: &mut Ui, info: &VersionInfo, time: &str, viewing: bool) {
+    let fill = if viewing { ui.visuals().selection.bg_fill } else { egui::Color32::TRANSPARENT };
     // The row senses clicks under its contents (the link keeps its own), for its menu.
     let row = egui::UiBuilder::new().id_salt(row_id(&info.id)).sense(Sense::click());
     let inner = ui.scope_builder(row, |ui| {
         egui::Frame::NONE.fill(fill).corner_radius(CornerRadius::same(4)).inner_margin(egui::Margin::symmetric(8, 6)).show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(egui::RichText::new(time).font(medium(12.5)).color(t.text));
-            ui.label(egui::RichText::new(info.author.clone()).font(regular(11.5)).color(t.text_dim));
+            ui.label(RichText::new(time).strong());
+            ui.label(RichText::new(info.author.clone()).small().weak());
             if !viewing {
-                let link = egui::Button::new(egui::RichText::new(tl!("Open version")).font(regular(12.0)).color(t.accent_text)).frame(false);
+                let link = egui::Button::new(RichText::new(tl!("Open version")).color(ui.visuals().hyperlink_color)).frame(false);
                 if ui.add(link).clicked() {
                     let _ = app.run("file.versions", json!({"open": info.id.clone()}));
                 }
@@ -248,10 +227,10 @@ fn version_row(app: &mut WordApp, ui: &mut Ui, info: &VersionInfo, time: &str, v
     ui.add_space(2.0);
 }
 
-fn legacy_row(app: &mut WordApp, ui: &mut Ui, index: usize, label: &str, date: &str, t: Tokens) {
+fn legacy_row(app: &mut WordApp, ui: &mut Ui, index: usize, label: &str, date: &str) {
     ui.group(|ui| {
-        ui.label(egui::RichText::new(local_timestamp(date)).font(regular(12.0)).color(t.text));
-        ui.label(egui::RichText::new(label).font(regular(11.5)).color(t.text_dim));
+        ui.label(RichText::new(local_timestamp(date)));
+        ui.label(RichText::new(label).small().weak());
         if ui.button(tl!("Restore")).clicked() {
             let _ = app.run("file.versions", json!({"restore": index}));
         }
@@ -260,39 +239,37 @@ fn legacy_row(app: &mut WordApp, ui: &mut Ui, index: usize, label: &str, date: &
 
 /// The bar Word shows above a document opened from Version History: which version this is, and
 /// Compare, Restore, Save a copy and Close.
-pub fn previous_bar(app: &mut WordApp, ui: &mut Ui) {
+pub fn previous_bar(ui: &mut Ui, _cx: &mut craft::ui::contract::BodyCx<'_>, app: &mut WordApp) {
     let Some(info) = app.session.previous_version().cloned() else { return };
-    let t = Tokens::get(ui.ctx());
     let when = date_and_time(&info.saved_at);
-    egui::Panel::top("previous_version_bar")
-        .exact_size(36.0)
-        .frame(egui::Frame::NONE.fill(t.selection).inner_margin(egui::Margin::symmetric(12, 6)).stroke(Stroke::new(1.0, t.border)))
-        .show(ui, |ui| {
-            ui.horizontal_centered(|ui| {
-                ui.label(egui::RichText::new(tl!("Previous version")).font(semibold(12.5)).color(t.text));
-                ui.label(egui::RichText::new(format!("{when} · {}", info.author)).font(regular(12.0)).color(t.text_dim));
-                ui.with_layout(egui::Layout::right_to_left(Align::Center), |ui| {
-                    if ui.button(tl!("Close")).on_hover_text(tl!("Back to the current version")).clicked() {
-                        let _ = app.run("file.closeVersion", json!({}));
-                    }
-                    if ui.button(tl!("Save a copy")).clicked() {
-                        let _ = app.run("file.saveAs", json!({}));
-                    }
-                    if ui.add(crate::widgets::primary_button(ui, tl!("Restore"))).clicked() {
-                        let _ = app.run("file.versions", json!({"restore": info.id.clone()}));
-                    }
-                    let compare = egui::Button::new(tl!("Compare")).selected(app.version_compared);
-                    let tip = if app.version_compared { tl!("Show the previous version again") } else { tl!("Show what changed since this version") };
-                    if ui.add(compare).on_hover_text(tip).clicked() {
-                        let _ = if app.version_compared {
-                            app.run("file.versions", json!({"open": info.id.clone()}))
-                        } else {
-                            app.run("file.compareVersion", json!({}))
-                        };
-                    }
-                });
+    let (fill, border) = (ui.visuals().selection.bg_fill, ui.visuals().widgets.noninteractive.bg_stroke.color);
+    egui::Frame::NONE.fill(fill).inner_margin(egui::Margin::symmetric(12, 6)).stroke(Stroke::new(1.0, border)).show(ui, |ui| {
+        ui.set_width(ui.available_width());
+        ui.horizontal(|ui| {
+            ui.label(RichText::new(tl!("Previous version")).strong());
+            ui.label(RichText::new(format!("{when} · {}", info.author)).weak());
+            ui.with_layout(egui::Layout::right_to_left(Align::Center), |ui| {
+                if ui.button(tl!("Close")).on_hover_text(tl!("Back to the current version")).clicked() {
+                    let _ = app.run("file.closeVersion", json!({}));
+                }
+                if ui.button(tl!("Save a copy")).clicked() {
+                    let _ = app.run("file.saveAs", json!({}));
+                }
+                if ui.button(RichText::new(tl!("Restore")).strong()).clicked() {
+                    let _ = app.run("file.versions", json!({"restore": info.id.clone()}));
+                }
+                let compare = egui::Button::new(tl!("Compare")).selected(app.version_compared);
+                let tip = if app.version_compared { tl!("Show the previous version again") } else { tl!("Show what changed since this version") };
+                if ui.add(compare).on_hover_text(tip).clicked() {
+                    let _ = if app.version_compared {
+                        app.run("file.versions", json!({"open": info.id.clone()}))
+                    } else {
+                        app.run("file.compareVersion", json!({}))
+                    };
+                }
             });
         });
+    });
 }
 
 #[cfg(test)]
@@ -307,14 +284,7 @@ mod tests {
     }
 
     fn harness(app: WordApp) -> egui_kittest::Harness<'static, WordApp> {
-        egui_kittest::Harness::builder().with_size(egui::vec2(1200.0, 760.0)).build_ui_state(
-            |ui, app: &mut WordApp| {
-                let ctx = ui.ctx().clone();
-                app.logic(&ctx);
-                app.ui(ui);
-            },
-            app,
-        )
+        crate::test_harness::builder().with_size(egui::vec2(1200.0, 760.0)).build_eframe(|_| app)
     }
 
     fn text(app: &WordApp) -> String {
@@ -337,7 +307,7 @@ mod tests {
     fn days_are_today_yesterday_or_a_date() {
         let at = |s: &str| LocalTime::parse(s).unwrap();
         let today = at("2026-03-01 09:30");
-        crate::i18n::set_current(crate::i18n::Lang::EN);
+        crate::i18n::apply_language(crate::i18n::Lang::EN);
         assert_eq!(day_heading(at("2026-03-01 00:00"), today), "Today");
         assert_eq!(day_heading(at("2026-02-28 23:59"), today), "Yesterday", "across a month end");
         assert_eq!(day_heading(at("2026-02-27 08:00"), today), "February 27, 2026");
@@ -345,12 +315,12 @@ mod tests {
         assert_eq!(time_of_day(at("2026-02-27 00:07")), "12:07 AM");
         assert_eq!(day_heading(at("2025-12-31 08:00"), at("2026-01-01 08:00")), "Yesterday", "across a year end");
         let pt = crate::i18n::Lang::all().find(|l| l.code() == "pt-br").unwrap();
-        crate::i18n::set_current(pt);
+        crate::i18n::apply_language(pt);
         assert_eq!(day_heading(at("2026-03-01 00:00"), today), "Hoje");
         assert_eq!(day_heading(at("2026-02-28 00:00"), today), "Ontem");
         assert_eq!(day_heading(at("2026-02-27 08:00"), today), "27 de fevereiro de 2026");
         assert_eq!(time_of_day(at("2026-02-27 15:05")), "15:05");
-        crate::i18n::set_current(crate::i18n::Lang::EN);
+        crate::i18n::apply_language(crate::i18n::Lang::EN);
         assert!(LocalTime::parse("2026-13-01 00:00").is_none());
         assert!(LocalTime::parse("garbage").is_none());
         assert!(LocalTime::parse("").is_none());
@@ -392,7 +362,7 @@ mod tests {
     #[cfg(not(target_arch = "wasm32"))]
     #[test]
     fn an_opened_version_is_read_only_highlighted_and_closes_back_to_the_document() {
-        crate::i18n::set_current(crate::i18n::Lang::EN);
+        crate::i18n::apply_language(crate::i18n::Lang::EN);
         let (mut app, dir, first) = with_history("open");
         assert!(app.session.dirty);
         app.run("file.versions", json!({})).unwrap();
@@ -418,7 +388,7 @@ mod tests {
         let refused = h.state_mut().run("text.insert", json!({"text": "x"}));
         assert!(refused.is_err());
         assert_eq!(text(h.state()), "First draft");
-        assert_eq!(h.state().status_msg.as_ref().map(|(m, _)| m.as_str()), Some(READ_ONLY));
+        assert_eq!(h.state().status.as_ref().map(|m| m.text.as_str()), Some(READ_ONLY));
         // Compare shows the changes as tracked changes, and pressing it again shows the version.
         h.get_by_label("Compare").click();
         h.run_steps(3);
@@ -475,13 +445,13 @@ mod tests {
         app.run("file.new", json!({})).unwrap();
         assert!(app.session.previous_version().is_none());
         app.run("file.close", json!({"discard": true})).ok();
-        app.dialog = None;
+        let _ = app.run("ui.saveChanges", json!({"answer": "cancel"}));
 
         app.run("file.versions", json!({"open": first.clone()})).unwrap();
         assert!(!app.close_requested(), "quitting asks about the document's changes");
         assert!(app.session.previous_version().is_none());
         assert_eq!(text(&app), "Second draft unsaved");
-        app.dialog = None;
+        let _ = app.run("ui.saveChanges", json!({"answer": "cancel"}));
 
         // With AutoSave on, closing writes the document's changes to its file first.
         app.session.autosave = true;
@@ -511,7 +481,7 @@ mod tests {
 
     #[test]
     fn the_pane_says_why_it_is_empty() {
-        crate::i18n::set_current(crate::i18n::Lang::EN);
+        crate::i18n::apply_language(crate::i18n::Lang::EN);
         let mut app = WordApp::new(wordcraft_engine::Session::new(wordcraft_doc::Document::new()), crate::Services::default());
         app.run("file.versions", json!({})).unwrap();
         let mut h = harness(app);
