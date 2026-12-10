@@ -5,7 +5,7 @@ edition.workspace = true
 license.workspace = true
 rust-version.workspace = true
 repository.workspace = true
-description = "simscorpbs/wordcraft fork of craft-libs' craft-proof (01315d9), with Portuguese hyphenation and grammar as in Word. Proofing per language for the Craft Apps: spelling, suggestions, grammar checks and hyphenation, a Hunspell .aff/.dic reader, and user and ignored words. Language data is embedded from craft-i18n at build time (CRAFT_I18N_DIR)."
+description = "simscorpbs/wordcraft fork of craft-libs' craft-proof (21804e1), with Portuguese hyphenation and grammar as in Word. Proofing per language for the Craft Apps: spelling, suggestions, grammar checks and hyphenation, a Hunspell .aff/.dic reader, and user and ignored words. Language data is embedded from craft-i18n at build time (CRAFT_I18N_DIR)."
 build = "build.rs"
 
 [lints]
@@ -18,4 +18,5 @@ toml = { version = "1", default-features = false, features = ["parse", "serde", 
 unicode-normalization = "0.1"
 
 [dev-dependencies]
+craft-testkit = { git = "https://github.com/storytold/craft-libs", rev = "21804e1e7e523b7d17d6ad6b80d401eee3e14320" }
 proptest = { workspace = true }

@@ -78,18 +78,6 @@ pub(super) fn doc_property(doc: &wordcraft_doc::Document, core: &wordcraft_doc::
     })
 }
 
-/// The language of field `k` of paragraph `p`: its run's, through the styles (the document's
-/// default when the run names none).
-pub(super) fn field_lang(doc: &wordcraft_doc::Document, p: &wordcraft_doc::Paragraph, k: usize) -> Option<String> {
-    let off = p.object_offsets().get(k).copied()?;
-    doc.styles.resolve_char(p.props.style.as_deref(), p.props_of_char(off)).lang
-}
-
-/// Word's picture for a date or time field without `\@`, in the field's language.
-pub(super) fn default_picture(name: &str, lang: Option<&str>) -> String {
-    if name == "TIME" { "h:mm am/pm".into() } else { crate::cmd::insert::default_date_picture(lang).into() }
-}
-
 /// A field's `\@` date picture: the quoted text after it (switches may follow), or one word.
 pub fn date_picture(instr: &str) -> Option<String> {
     let rest = instr.split_once("\\@")?.1.trim_start();

@@ -75,7 +75,7 @@ fn compare_version(s: &mut Session, v: &Value) -> CmdResult {
     let shown = s.doc.clone();
     s.doc = version;
     s.doc.ensure_nonempty();
-    let result = match super::tools::compare_documents(s, &current, &Value::Object(params)) {
+    let result = match super::tools::compare_documents(s, current, false, &Value::Object(params)) {
         Ok(result) => result,
         Err(e) => {
             s.doc = shown;
